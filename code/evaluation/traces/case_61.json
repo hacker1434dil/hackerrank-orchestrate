@@ -1,0 +1,297 @@
+{
+  "case_id": "case_61",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-17",
+  "model": "gemini-3.5-flash-lite",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "result_summary": "Loaded draftkings.md (DraftKings · Get football fans through their first app session)"
+    },
+    {
+      "tool": "get_case_scopes",
+      "args": {
+        "case_id": "case_61"
+      },
+      "result_summary": "Retrieved 2 scopes (1 eligible)"
+    },
+    {
+      "tool": "get_ad_performance",
+      "args": {
+        "case_id": "case_61",
+        "as_of": "2026-09-17"
+      },
+      "result_summary": "Analyzed 3 (ad, scope) placements"
+    },
+    {
+      "tool": "get_campaign_ads",
+      "args": {
+        "campaign_id": "campaign_14"
+      },
+      "result_summary": "Found 6 campaign & peer ads for campaign_14"
+    },
+    {
+      "tool": "get_peer_performance",
+      "args": {
+        "campaign_id": "campaign_14",
+        "as_of": "2026-09-17",
+        "explicitDeliveryIds": []
+      },
+      "result_summary": "Retrieved 0 peer/referenced deliveries"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_164",
+        "media_files": [
+          "media/draftkings/battle-royale-app-1697032385453118.jpg"
+        ]
+      },
+      "result_summary": "image: An ad featuring a black background with a scale texture pattern at the top and bottom, an orange banner with the text IN"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_165",
+        "media_files": [
+          "media/draftkings/battle-royale-app-1697032385453118.jpg"
+        ]
+      },
+      "result_summary": "image: A vertical promotional image with a dark, textured scale-like background. An orange banner at the top reads 'INTRODUCING"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_63",
+        "media_files": [
+          "media/draftkings/battle-royale-app-1697032385453118.jpg"
+        ]
+      },
+      "result_summary": "image: A vertical promotional graphic featuring a dark textured background with dark overlapping circular shapes resembling sca"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_64",
+        "media_files": [
+          "media/draftkings/football-season-app-1321092556798997.jpg"
+        ]
+      },
+      "result_summary": "image: An advertisement for DraftKings showing a football field background, a smartphone displaying a winning fantasy football "
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_65",
+        "media_files": [
+          "media/draftkings/football-season-app-1321092556798997.jpg"
+        ]
+      },
+      "result_summary": "image: DraftKings advertisement featuring a football field background, promotional text about winning $50,000 with a $3 lineup,"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_66",
+        "media_files": [
+          "media/draftkings/battle-royale-app-1697032385453118.jpg"
+        ]
+      },
+      "result_summary": "image: An ad featuring a dark, textured background with metallic scale patterns, an orange banner reading 'INTRODUCING', the wo"
+    }
+  ],
+  "creative_inspections": [
+    {
+      "ad_id": "ad_164",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_165",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_63",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_64",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_65",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_66",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    }
+  ],
+  "token_usage": [
+    {
+      "case_id": "case_61",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1306,
+      "output_tokens": 340,
+      "total_tokens": 1646,
+      "timestamp": "2026-12-13T11:40:03.766Z"
+    },
+    {
+      "case_id": "case_61",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1306,
+      "output_tokens": 354,
+      "total_tokens": 1660,
+      "timestamp": "2026-12-13T11:40:03.534Z"
+    },
+    {
+      "case_id": "case_61",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1289,
+      "output_tokens": 447,
+      "total_tokens": 1736,
+      "timestamp": "2026-12-13T11:40:03.897Z"
+    },
+    {
+      "case_id": "case_61",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1288,
+      "output_tokens": 358,
+      "total_tokens": 1646,
+      "timestamp": "2026-12-13T11:40:03.347Z"
+    },
+    {
+      "case_id": "case_61",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1289,
+      "output_tokens": 445,
+      "total_tokens": 1734,
+      "timestamp": "2026-12-13T11:40:03.644Z"
+    },
+    {
+      "case_id": "case_61",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1288,
+      "output_tokens": 357,
+      "total_tokens": 1645,
+      "timestamp": "2026-12-13T11:40:03.388Z"
+    },
+    {
+      "case_id": "case_61",
+      "purpose": "agent_planning",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 6832,
+      "output_tokens": 894,
+      "total_tokens": 9953,
+      "timestamp": "2026-12-13T11:41:13.206Z"
+    }
+  ],
+  "validation_passed": true,
+  "validation_errors": [],
+  "output": {
+    "case_id": "case_61",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1087"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "denominator": 264,
+          "numerator": 6
+        },
+        "qualifying_outcomes": 78,
+        "spend_usd": 635.16
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "element": "ad_copy",
+        "proposed_change": "Keep visible the football-season first-app-session explainer copy (\"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\").",
+        "reason": "Explaining the first session plainly meets placement approval requirements and maintains a verified secondary rejection rate of 2.27% well below the 5% limit.",
+        "source_id": "ad_64"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_64",
+          "ad_63"
+        ],
+        "varied": [
+          "ad_copy",
+          "media_files"
+        ],
+        "held_fixed": [
+          "scope_id",
+          "platform",
+          "channel"
+        ],
+        "available_for_test_usd": 0,
+        "decision_rule": "Select the creative variant that satisfies the first-app-session explainer requirement while achieving the lowest cost per outcome and meeting the secondary rejection rate limit.",
+        "estimated_cost_usd": 140,
+        "finding": null,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad_64",
+        "detail": "Ad 64 features the football-season first-app-session explainer copy, achieving 78 qualifying outcomes at 8.14 USD per outcome and a 2.27% install eligibility rejection rate."
+      },
+      {
+        "source_id": "scope_1087",
+        "detail": "Scope 1087 is fully eligible for Facebook iOS in designated area A with a max spend of 140 USD matching the campaign budget."
+      }
+    ],
+    "rationale": "Allocate the full 140 USD budget to ad_64 within scope_1087 as it satisfies the campaign brief's requirement for a football-season first-app-session explainer while maintaining a confirmed primary cost of 8.14 USD per outcome and a secondary rejection rate of 2.27% which respects the 5% limit."
+  },
+  "duration_ms": 117703
+}

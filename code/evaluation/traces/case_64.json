@@ -1,0 +1,230 @@
+{
+  "case_id": "case_64",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "model": "gemini-3.5-flash-lite",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Loaded linkedin.md (LinkedIn · Get B2B marketers to launch their first LinkedIn ad)"
+    },
+    {
+      "tool": "get_case_scopes",
+      "args": {
+        "case_id": "case_64"
+      },
+      "result_summary": "Retrieved 2 scopes (1 eligible)"
+    },
+    {
+      "tool": "get_ad_performance",
+      "args": {
+        "case_id": "case_64",
+        "as_of": "2026-08-27"
+      },
+      "result_summary": "Analyzed 3 (ad, scope) placements"
+    },
+    {
+      "tool": "get_campaign_ads",
+      "args": {
+        "campaign_id": "campaign_28"
+      },
+      "result_summary": "Found 5 campaign & peer ads for campaign_28"
+    },
+    {
+      "tool": "get_peer_performance",
+      "args": {
+        "campaign_id": "campaign_28",
+        "as_of": "2026-08-27",
+        "explicitDeliveryIds": []
+      },
+      "result_summary": "Retrieved 0 peer/referenced deliveries"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_131",
+        "media_files": [
+          "media/linkedin/designed-to-work-1117316390974202.jpg"
+        ]
+      },
+      "result_summary": "[CACHE] image: A man wearing a red sweater and dark pants is lounging backwards in a curved green modern armchair, holding a laptop on "
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_132",
+        "media_files": [
+          "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        ]
+      },
+      "result_summary": "[CACHE] image: An indoor office scene featuring a woman in a rusty orange top looking up thoughtfully as white smoke rises from a coffe"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_133",
+        "media_files": [
+          "media/linkedin/designed-to-work-1117316390974202.jpg"
+        ]
+      },
+      "result_summary": "image: A man wearing an orange sweater, blue trousers, and dark shoes sits reclining deeply inside an abstract, curved light-gr"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_134",
+        "media_files": [
+          "media/linkedin/views-without-conversions-1132163459198338.jpg"
+        ]
+      },
+      "result_summary": "image: A woman in an office setting stands behind a counter with a smoking glass beaker and coffee beans, waving smoke away whi"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_184",
+        "media_files": [
+          "media/linkedin/designed-to-work-1117316390974202.jpg"
+        ]
+      },
+      "result_summary": "[CACHE] image: A man is lounging in an unusual, curvy green armchair with his legs propped up, using a laptop in an office setting. Bol"
+    }
+  ],
+  "creative_inspections": [
+    {
+      "ad_id": "ad_131",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": true
+    },
+    {
+      "ad_id": "ad_132",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": true
+    },
+    {
+      "ad_id": "ad_133",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_134",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_184",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": true
+    }
+  ],
+  "token_usage": [
+    {
+      "case_id": "case_64",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1293,
+      "output_tokens": 214,
+      "total_tokens": 1507,
+      "timestamp": "2026-12-13T11:41:12.662Z"
+    },
+    {
+      "case_id": "case_64",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1286,
+      "output_tokens": 187,
+      "total_tokens": 1473,
+      "timestamp": "2026-12-13T11:41:11.260Z"
+    },
+    {
+      "case_id": "case_64",
+      "purpose": "agent_planning",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5521,
+      "output_tokens": 761,
+      "total_tokens": 8361,
+      "timestamp": "2026-12-13T11:42:09.063Z"
+    }
+  ],
+  "validation_passed": true,
+  "validation_errors": [],
+  "output": {
+    "case_id": "case_64",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1089"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "denominator": 252,
+          "numerator": 16
+        },
+        "qualifying_outcomes": 36,
+        "spend_usd": 294.12
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate the draft-to-publish instructional step before the high-level benefit while retaining the views-without-conversions creative and copy.",
+        "reason": "Satisfies placement approval requirements and maintains strong performance.",
+        "reference": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+        "source_id": "ad_132"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad_132",
+        "detail": "Ad 132 utilizes the required views-without-conversions creative and copy."
+      },
+      {
+        "source_id": "delivery_1972",
+        "detail": "Historical delivery record for ad_132 in scope_1089."
+      },
+      {
+        "source_id": "outcome-report_4144",
+        "detail": "Confirmed 36 verified first sandbox campaign published outcomes."
+      },
+      {
+        "source_id": "secondary-report_2039",
+        "detail": "Confirmed first sandbox publish failure rate of 6.35% (numerator 16, denominator 252)."
+      }
+    ],
+    "rationale": "Allocate the full budget of 120 USD to ad_132 in scope_1089 as it complies with the placement requirement for views-without-conversions creative and copy, achieving a confirmed cost per outcome of 8.17 USD and a failure rate of 6.35%, well below the 10% limit."
+  },
+  "duration_ms": 59274
+}

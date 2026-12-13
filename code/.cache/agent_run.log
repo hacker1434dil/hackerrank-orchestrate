@@ -1,0 +1,30 @@
+
+> campaign-allocation-agent@1.0.0 agent
+> tsx code/main.ts --concurrency 6
+
+Loaded dataset: 500 scored requests, 37 sample requests, 30 briefs, 221 ads.
+Selected 500 request(s) (mode=gemini-agent).
+(node:1196) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[1/500] case_43 (campaign_09) -> OK (6761ms)
+[2/500] case_36 (campaign_02) -> OK (12495ms)
+[3/500] case_46 (campaign_13) -> OK (6092ms)
+[4/500] case_44 (campaign_11) -> OK (16266ms)
+[5/500] case_41 (campaign_04) -> OK (18691ms)
+[6/500] case_37 (campaign_21) -> OK (19593ms)
+[7/500] case_38 (campaign_15) -> OK (20896ms)
+[8/500] case_49 (campaign_16) -> OK (5739ms)
+[9/500] case_48 (campaign_12) -> OK (70287ms)
+[10/500] case_55 (campaign_10) -> OK (61151ms)
+[11/500] case_47 (campaign_13) -> OK (71727ms)
+[12/500] case_50 (campaign_01) -> OK (66530ms)
+[13/500] case_52 (campaign_16) -> OK (69177ms)
+[14/500] case_57 (campaign_06) -> OK (117786ms)
+[15/500] case_60 (campaign_16) -> OK (116645ms)
+[16/500] case_58 (campaign_28) -> OK (119881ms)
+[17/500] case_59 (campaign_22) -> OK (120276ms)
+[18/500] case_54 (campaign_09) -> OK (183731ms)
+[19/500] case_61 (campaign_14) -> OK (117703ms)
+[20/500] case_65 (campaign_13) -> OK (5749ms)
+[21/500] case_67 (campaign_26) -> OK (6233ms)
+[22/500] case_64 (campaign_28) -> OK (59274ms)

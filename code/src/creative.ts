@@ -4,10 +4,31 @@ import path from 'node:path';
 import { GoogleGenAI, Type, createPartFromUri } from '@google/genai';
 import type { AdRecord, CreativeInspectionResult, TokenUsageEntry } from './types.js';
 
+export function loadEnvFiles(): void {
+  const load = (process as unknown as { loadEnvFile?: (p?: string) => void }).loadEnvFile;
+  if (typeof load !== 'function') return;
+  for (const name of ['.env.local', '.env']) {
+    const full = path.resolve(process.cwd(), name);
+    if (fs.existsSync(full)) {
+      try {
+        load(full);
+      } catch {
+        // Ignore unreadable or malformed env files
+      }
+    }
+  }
+}
+
+export function getGeminiApiKey(): string | undefined {
+  loadEnvFiles();
+  const key = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
+  return key && key.trim() ? key.trim() : undefined;
+}
+
 export function createGeminiClient(): GoogleGenAI {
-  const apiKey = process.env.GEMINI_API_KEY;
+  const apiKey = getGeminiApiKey();
   if (!apiKey) {
-    throw new Error('GEMINI_API_KEY is not set in environment variables.');
+    throw new Error('GEMINI_API_KEY is not set in environment variables or .env.');
   }
   return new GoogleGenAI({
     apiKey,
@@ -19,29 +40,80 @@ export function createGeminiClient(): GoogleGenAI {
   });
 }
 
-export async function withRetry<T>(fn: () => Promise<T>, maxRetries = 5, baseDelayMs = 1500): Promise<T> {
+let globalCooldownUntil = 0;
+let rateGateChain: Promise<void> = Promise.resolve();
+
+async function waitForRateGate(skipRpmDelay = false): Promise<void> {
+  const rpm = skipRpmDelay ? 0 : Number(process.env.GEMINI_RPM || 0);
+  const prev = rateGateChain;
+  let release!: () => void;
+  rateGateChain = new Promise<void>((res) => {
+    release = res;
+  });
+  await prev;
+  try {
+    const now = Date.now();
+    if (globalCooldownUntil > now) {
+      await new Promise((r) => setTimeout(r, globalCooldownUntil - now));
+    }
+    if (rpm > 0) {
+      const spacingMs = Math.ceil(60000 / rpm);
+      await new Promise((r) => setTimeout(r, spacingMs));
+    }
+  } finally {
+    release();
+  }
+}
+
+function parseRetryDelayMs(msg: string): number | null {
+  const retryInMatch = msg.match(/retry in\s+(\d+(?:\.\d+)?)s/i);
+  if (retryInMatch) {
+    return Math.ceil(Number(retryInMatch[1]) * 1000) + 1500;
+  }
+  const retryDelayMatch = msg.match(/"retryDelay"\s*:\s*"(\d+(?:\.\d+)?)s"/i);
+  if (retryDelayMatch) {
+    return Math.ceil(Number(retryDelayMatch[1]) * 1000) + 1500;
+  }
+  return null;
+}
+
+export async function withRetry<T>(
+  fn: () => Promise<T>,
+  maxRetries = 12,
+  baseDelayMs = 2000,
+  skipRpmDelay = false
+): Promise<T> {
   let lastErr: unknown;
   for (let attempt = 0; attempt <= maxRetries; attempt++) {
+    await waitForRateGate(skipRpmDelay);
     try {
       return await fn();
     } catch (err) {
       lastErr = err;
       const msg = err instanceof Error ? err.message : String(err);
+      const is429 = msg.includes('429') || msg.includes('RESOURCE_EXHAUSTED');
       const isRetryable =
-        msg.includes('429') ||
+        is429 ||
         msg.includes('500') ||
         msg.includes('502') ||
         msg.includes('503') ||
         msg.includes('504') ||
-        msg.includes('RESOURCE_EXHAUSTED') ||
         msg.includes('UNAVAILABLE') ||
         msg.includes('fetch failed') ||
         msg.includes('ETIMEDOUT');
-      if (!isRetryable || attempt === maxRetries) {
+      const parsedDelay = parseRetryDelayMs(msg);
+      const isDailyQuota =
+        msg.includes('GenerateRequestsPerDay') ||
+        msg.includes('per day limit') ||
+        (parsedDelay !== null && parsedDelay > 180_000);
+      if (!isRetryable || isDailyQuota || attempt === maxRetries) {
         throw err;
       }
-      const jitter = Math.random() * 500;
-      const delay = baseDelayMs * Math.pow(2, attempt) + jitter;
+      const jitter = Math.random() * 1000;
+      const delay = parsedDelay ?? Math.min(60000, baseDelayMs * Math.pow(2, attempt)) + jitter;
+      if (is429) {
+        globalCooldownUntil = Math.max(globalCooldownUntil, Date.now() + delay);
+      }
       await new Promise((r) => setTimeout(r, delay));
     }
   }
@@ -183,7 +255,7 @@ export class CreativeInspector {
                 throw new Error(`Video processing timeout for ${rel}`);
               }
               await new Promise((r) => setTimeout(r, 2000));
-              const info = await withRetry(() => ai.files.get({ name: uploaded.name! }));
+              const info = await withRetry(() => ai.files.get({ name: uploaded.name! }), 8, 1500, true);
               fileState = info.state;
               fileUri = info.uri ?? fileUri;
               fileMime = info.mimeType ?? fileMime;

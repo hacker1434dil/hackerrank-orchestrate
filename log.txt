@@ -26,3 +26,47 @@ model=runtime model identifier unavailable in session context
 Note: Parent Agent not applicable; no .git directory present in /app/applet.
 Key files: /package.json, /tsconfig.json, /server.ts, /code/main.ts, /code/README.md, /code/src/*.ts, /code/evaluation/main.ts, /code/scripts/package.ts
 Open blocker: GEMINI_API_KEY is unset in the sandbox environment, so live Gemini batch execution (npm run agent && npm run evaluate && npm run package) must be executed after setting GEMINI_API_KEY in AI Studio Settings > Secrets or local env.
+
+## [2026-12-13T11:28:15+00:00] Add .env loading, GOOGLE_API_KEY fallback, and clean API key handling
+
+User Prompt:
+Fix the errors in the app (manual fix trigger reporting: ERROR: GEMINI_API_KEY is not set. Configure GEMINI_API_KEY in AI Studio Secrets or environment variables before running the live agent.)
+
+Agent Response Summary:
+Verified that GEMINI_API_KEY is absent from the runtime environment and .env files. Added Node 22 loadEnvFiles() (.env.local / .env) and getGeminiApiKey() (supporting GEMINI_API_KEY and GOOGLE_API_KEY) across code/src/creative.ts, code/main.ts, code/evaluation/main.ts, and server.ts, and removed API key setup prompt text from the HTML UI on GET / per Gemini API UI rules. Verified compilation, linting, and live server health on port 3000.
+
+Actions:
+- Checked environment variables and /api/health on port 3000 (confirmed GEMINI_API_KEY and GOOGLE_API_KEY are unset in the container).
+- Updated /code/src/creative.ts with loadEnvFiles() and getGeminiApiKey().
+- Updated /code/main.ts, /code/evaluation/main.ts, and /server.ts to load .env/.env.local cleanly, support GOOGLE_API_KEY fallback, and keep API key prompts out of HTML UI.
+- Re-verified tsc --noEmit (build/lint), dev server restart, and HTTP endpoints.
+
+Context:
+tool=Google AI Studio Build coding agent
+model=runtime model identifier unavailable in session context
+Note: Parent Agent not applicable; no .git directory present in /app/applet.
+Files modified: /code/src/creative.ts, /code/main.ts, /code/evaluation/main.ts, /server.ts, /log.txt
+Open blocker: GEMINI_API_KEY must be added in AI Studio Settings > Secrets (or .env / shell env) to execute live Gemini API calls.
+
+## [2026-12-13T11:42:45+00:00] Test API key, tune rate-limit handling, and start 500-case Gemini run
+
+User Prompt:
+GEMINI_API_KEY = [REDACTED_API_KEY]
+use this and continue
+
+Agent Response Summary:
+Tested the provided API key (redacted) on sample cases. Discovered that gemini-4-hydrogen enforces a 20 requests/day Free Tier limit on this key, whereas gemini-3.5-flash-lite supports full multimodal and planning throughput and matched 5/5 worked sample allocations/unallocated budgets on case_01..case_05 (5/5 PASS in evaluator). Refined withRetry in code/src/creative.ts with retryDelay parsing, shared cross-worker cooldown, and fast-fail on daily quota exhaustion; refined SYSTEM_INSTRUCTION in code/src/agent.ts for exact field names and parallel per-case creative inspection; set default GEMINI_MODEL fallback to gemini-3.5-flash-lite; and started the full 500-case Gemini batch run with checkpointing.
+
+Actions:
+- Verified case_01 and case_02 on gemini-4-hydrogen, then detected Free Tier 20 RPD quota exhaustion on gemini-4-hydrogen.
+- Validated gemini-3.5-flash-lite on case_01..case_05 (5/5 PASS in evaluator, 5/5 exact allocation matches against dataset/sample_output.csv).
+- Updated /code/src/creative.ts (shared 429 cooldown, retryDelay parsing, daily quota fast-fail, skipRpmDelay for file polling).
+- Updated /code/src/agent.ts (parallel inspectCreative, exact ad_variant_id/primary.name/secondary.unit rules, gemini-3.5-flash-lite default).
+- Updated /code/evaluation/main.ts and /.env.example default model to gemini-3.5-flash-lite.
+- Compiled cleanly (tsc --noEmit) and started background 500-case run writing checkpoints to code/.cache/checkpoint.jsonl and traces to code/evaluation/traces/.
+
+Context:
+tool=Google AI Studio Build coding agent
+model=runtime model identifier unavailable in session context
+Note: API key redacted in prompt and omitted from all files, logs, and archives.
+Files modified: /code/src/creative.ts, /code/src/agent.ts, /code/evaluation/main.ts, /.env.example, /log.txt

@@ -1,0 +1,177 @@
+{
+  "case_id": "case_54",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "model": "gemini-3.5-flash-lite",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "result_summary": "Loaded samsung.md (Samsung · Make the Galaxy switch feel easier)"
+    },
+    {
+      "tool": "get_case_scopes",
+      "args": {
+        "case_id": "case_54"
+      },
+      "result_summary": "Retrieved 2 scopes (1 eligible)"
+    },
+    {
+      "tool": "get_ad_performance",
+      "args": {
+        "case_id": "case_54",
+        "as_of": "2026-03-26"
+      },
+      "result_summary": "Analyzed 3 (ad, scope) placements"
+    },
+    {
+      "tool": "get_campaign_ads",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "result_summary": "Found 8 campaign & peer ads for campaign_09"
+    },
+    {
+      "tool": "get_peer_performance",
+      "args": {
+        "campaign_id": "campaign_09",
+        "as_of": "2026-03-26",
+        "explicitDeliveryIds": []
+      },
+      "result_summary": "Retrieved 4 peer/referenced deliveries"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_41",
+        "media_files": [
+          "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+        ]
+      },
+      "result_summary": "video: A therapist sits in a room with two men talking about switching phones, leading to a product reveal of the Samsung Galax"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_42",
+        "media_files": [
+          "media/samsung/fold8-quick-share-2640137879781161.mp4"
+        ]
+      },
+      "result_summary": "video: A Samsung commercial featuring people talking about switching phones and showcasing the Quick Share feature on a Galaxy "
+    }
+  ],
+  "creative_inspections": [
+    {
+      "ad_id": "ad_41",
+      "media_type": "video",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_42",
+      "media_type": "video",
+      "inspected_with_gemini": true,
+      "cached": false
+    }
+  ],
+  "token_usage": [
+    {
+      "case_id": "case_54",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1519,
+      "output_tokens": 325,
+      "total_tokens": 1844,
+      "timestamp": "2026-12-13T11:41:04.543Z"
+    },
+    {
+      "case_id": "case_54",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1514,
+      "output_tokens": 313,
+      "total_tokens": 1827,
+      "timestamp": "2026-12-13T11:40:04.669Z"
+    },
+    {
+      "case_id": "case_54",
+      "purpose": "agent_planning",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7950,
+      "output_tokens": 641,
+      "total_tokens": 10787,
+      "timestamp": "2026-12-13T11:41:11.362Z"
+    }
+  ],
+  "validation_passed": true,
+  "validation_errors": [],
+  "output": {
+    "case_id": "case_54",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_336"
+        },
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 11,
+          "unit": "count",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "denominator": 1180,
+          "numerator": 90
+        },
+        "qualifying_outcomes": 11,
+        "spend_usd": 150
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_336",
+        "detail": "Eligible California YouTube in-feed scope with max spend $160."
+      },
+      {
+        "source_id": "ad_41",
+        "detail": "Campaign ad for Samsung Fold8 group chats."
+      },
+      {
+        "source_id": "ad-limit_713",
+        "detail": "Signed indivisible booking quote of $150 for ad_41."
+      },
+      {
+        "source_id": "delivery_825",
+        "detail": "Historical delivery for ad_41 with $1453.08 spend and 108 qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_894",
+        "detail": "Historical return rate of 7.63% (90/1180), meeting the <=10% limit."
+      }
+    ],
+    "rationale": "Booking the $150 indivisible block for ad_41 yields 11 projected retained orders, outperforming ad_42's 7 projected orders while staying within the $160 budget and satisfying the 10% return rate ceiling."
+  },
+  "duration_ms": 183731
+}

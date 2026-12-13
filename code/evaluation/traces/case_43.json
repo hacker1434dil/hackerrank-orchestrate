@@ -1,0 +1,122 @@
+{
+  "case_id": "case_43",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "model": "gemini-3.5-flash-lite",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "result_summary": "Loaded samsung.md (Samsung · Make the Galaxy switch feel easier)"
+    },
+    {
+      "tool": "get_case_scopes",
+      "args": {
+        "case_id": "case_43"
+      },
+      "result_summary": "Retrieved 1 scopes (1 eligible)"
+    },
+    {
+      "tool": "get_ad_performance",
+      "args": {
+        "case_id": "case_43",
+        "as_of": "2026-03-24"
+      },
+      "result_summary": "Analyzed 2 (ad, scope) placements"
+    },
+    {
+      "tool": "get_campaign_ads",
+      "args": {
+        "campaign_id": "campaign_09"
+      },
+      "result_summary": "Found 8 campaign & peer ads for campaign_09"
+    },
+    {
+      "tool": "get_peer_performance",
+      "args": {
+        "campaign_id": "campaign_09",
+        "as_of": "2026-03-24",
+        "explicitDeliveryIds": []
+      },
+      "result_summary": "Retrieved 4 peer/referenced deliveries"
+    }
+  ],
+  "creative_inspections": [],
+  "token_usage": [
+    {
+      "case_id": "case_43",
+      "purpose": "agent_planning",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5881,
+      "output_tokens": 595,
+      "total_tokens": 8366,
+      "timestamp": "2026-12-13T11:37:53.509Z"
+    }
+  ],
+  "validation_passed": true,
+  "validation_errors": [],
+  "output": {
+    "case_id": "case_43",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "denominator": 56,
+          "numerator": 4
+        },
+        "qualifying_outcomes": 20,
+        "spend_usd": 82.98
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_820",
+        "detail": "Delivery records for ad_41 showing baseline performance and spend."
+      },
+      {
+        "source_id": "outcome-report_1643",
+        "detail": "Confirmed outcome report for ad_41 indicating 20 retained qualifying outcomes."
+      },
+      {
+        "source_id": "secondary-report_889",
+        "detail": "Secondary return rate report for ad_41 confirming 7.14% return rate, passing the <= 10% limit."
+      },
+      {
+        "source_id": "scope_333",
+        "detail": "Eligible scope definition with a max spend limit of USD 160."
+      }
+    ],
+    "rationale": "Allocate the full remaining $160 budget to ad_41 on scope_333 as it delivers a superior confirmed cost per outcome of $4.15 with a return rate of 7.14%, successfully meeting all campaign constraints and limits."
+  },
+  "duration_ms": 6761
+}

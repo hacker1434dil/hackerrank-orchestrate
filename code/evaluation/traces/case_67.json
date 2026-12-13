@@ -1,0 +1,143 @@
+{
+  "case_id": "case_67",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "model": "gemini-3.5-flash-lite",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Loaded bose.md (Bose · Sell the Bose Coastal Collection before it sells out)"
+    },
+    {
+      "tool": "get_case_scopes",
+      "args": {
+        "case_id": "case_67"
+      },
+      "result_summary": "Retrieved 2 scopes (1 eligible)"
+    },
+    {
+      "tool": "get_ad_performance",
+      "args": {
+        "case_id": "case_67",
+        "as_of": "2026-06-19"
+      },
+      "result_summary": "Analyzed 3 (ad, scope) placements"
+    },
+    {
+      "tool": "get_campaign_ads",
+      "args": {
+        "campaign_id": "campaign_26"
+      },
+      "result_summary": "Found 5 campaign & peer ads for campaign_26"
+    },
+    {
+      "tool": "get_peer_performance",
+      "args": {
+        "campaign_id": "campaign_26",
+        "as_of": "2026-06-19",
+        "explicitDeliveryIds": []
+      },
+      "result_summary": "Retrieved 0 peer/referenced deliveries"
+    }
+  ],
+  "creative_inspections": [],
+  "token_usage": [
+    {
+      "case_id": "case_67",
+      "purpose": "agent_planning",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 4356,
+      "output_tokens": 836,
+      "total_tokens": 7014,
+      "timestamp": "2026-12-13T11:41:17.595Z"
+    }
+  ],
+  "validation_passed": true,
+  "validation_errors": [],
+  "output": {
+    "case_id": "case_67",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 2401.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "denominator": 488,
+          "numerator": 28
+        },
+        "qualifying_outcomes": 80,
+        "spend_usd": 958.08
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_349"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 3745.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "denominator": 190,
+          "numerator": 12
+        },
+        "qualifying_outcomes": 112,
+        "spend_usd": 958.08
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_844",
+        "detail": "Delivery 844 for ad_124 achieved 112 retained eligible orders and a return rate of 6.32%."
+      },
+      {
+        "source_id": "delivery_843",
+        "detail": "Delivery 843 for ad_123 achieved 80 retained eligible orders after signed review reconciliation."
+      },
+      {
+        "source_id": "outcome-report_1696",
+        "detail": "Signed review for ad_123 updated the outcome count from 160 to 80, accounting for returns and unfulfilled items."
+      }
+    ],
+    "rationale": "Allocate the remaining $155 budget to ad_124 within scope_349, as it generated superior net value ($3,745.92) and 112 retained orders while maintaining a return rate of 6.32% (well below the 8% limit). Discrepancies between initial funnel orders placed and final outcomes are driven by post-checkout fulfillment exclusions, returns, and signed reviews."
+  },
+  "duration_ms": 6233
+}

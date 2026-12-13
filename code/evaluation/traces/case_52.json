@@ -1,0 +1,222 @@
+{
+  "case_id": "case_52",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "model": "gemini-3.5-flash-lite",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Loaded amul.md (Amul · Bring people to a new Amul parlour)"
+    },
+    {
+      "tool": "get_case_scopes",
+      "args": {
+        "case_id": "case_52"
+      },
+      "result_summary": "Retrieved 3 scopes (1 eligible)"
+    },
+    {
+      "tool": "get_ad_performance",
+      "args": {
+        "case_id": "case_52",
+        "as_of": "2026-05-22"
+      },
+      "result_summary": "Analyzed 4 (ad, scope) placements"
+    },
+    {
+      "tool": "get_campaign_ads",
+      "args": {
+        "campaign_id": "campaign_16"
+      },
+      "result_summary": "Found 6 campaign & peer ads for campaign_16"
+    },
+    {
+      "tool": "get_peer_performance",
+      "args": {
+        "campaign_id": "campaign_16",
+        "as_of": "2026-05-22",
+        "explicitDeliveryIds": []
+      },
+      "result_summary": "Retrieved 0 peer/referenced deliveries"
+    },
+    {
+      "tool": "get_completed_ab_tests",
+      "args": {
+        "case_id": "case_52",
+        "as_of": "2026-05-22"
+      },
+      "result_summary": "Analyzed 1 A/B comparisons (ab-test_52)"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_167",
+        "media_files": [
+          "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        ]
+      },
+      "result_summary": "[CACHE] image: A static marketing graphic for Amul featuring a storefront view of an Amul Ice-cream Parlour on a light blue background "
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_71",
+        "media_files": [
+          "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+        ]
+      },
+      "result_summary": "[CACHE] image: A static vertical marketing graphic for Amul featuring a light blue upper background and a dark blue lower background. T"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_72",
+        "media_files": [
+          "media/amul/parbhani-parlour-1705825387657865.jpg"
+        ]
+      },
+      "result_summary": "image: An advertisement for an Amul Parlour featuring a storefront with two workers in red shirts inside, surrounded by blue sk"
+    }
+  ],
+  "creative_inspections": [
+    {
+      "ad_id": "ad_167",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": true
+    },
+    {
+      "ad_id": "ad_71",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": true
+    },
+    {
+      "ad_id": "ad_72",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    }
+  ],
+  "token_usage": [
+    {
+      "case_id": "case_52",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1280,
+      "output_tokens": 273,
+      "total_tokens": 1553,
+      "timestamp": "2026-12-13T11:39:03.624Z"
+    },
+    {
+      "case_id": "case_52",
+      "purpose": "agent_planning",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 8032,
+      "output_tokens": 955,
+      "total_tokens": 12830,
+      "timestamp": "2026-12-13T11:39:15.502Z"
+    }
+  ],
+  "validation_passed": true,
+  "validation_errors": [],
+  "output": {
+    "case_id": "case_52",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "denominator": 327,
+          "numerator": 30
+        },
+        "qualifying_outcomes": 48,
+        "spend_usd": 352.23
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "visual",
+        "proposed_change": "Display only the top 76% of the storefront photo height with the supplied Nashik caption and CTA unchanged.",
+        "reason": "Required by signed storefront artwork clearance to exclude incorrect store addresses.",
+        "reference": null,
+        "source_id": "ad-limit_703"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_52",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption opening line"
+        ],
+        "held_fixed": [
+          "offer",
+          "CTA",
+          "media",
+          "channel",
+          "delivery dates"
+        ],
+        "available_for_test_usd": null,
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "finding": "The dashboard advantage of treatment ad_167 was confounded by pooling an ineligible open prospecting scope. Isolating eligible Nashik scope_191 shows ad_71 achieved a superior cost per outcome.",
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_191",
+        "detail": "Eligible Nashik scope with max spend USD 150."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Control ad achieving confirmed cost per outcome of USD 7.34."
+      },
+      {
+        "source_id": "ad-limit_703",
+        "detail": "Ad limit specifying artwork crop to top 76% for Nashik placement."
+      },
+      {
+        "source_id": "ab-test_52",
+        "detail": "Completed A/B test comparing arm_01 and arm_02 with pooling caveats."
+      }
+    ],
+    "rationale": "Allocate the USD 150 budget to ad_71 on eligible Nashik scope_191. Treatment ad_167 appeared better on the dashboard only because it improperly pooled an ineligible scope; isolating scope_191 confirms ad_71 delivers a superior cost per outcome (USD 7.34 vs USD 8.81) while satisfying the 10% invalid code limit. Future placements must display only the top 76% of the storefront photo per ad-limit_703."
+  },
+  "duration_ms": 69177
+}

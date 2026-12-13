@@ -1,0 +1,2986 @@
+{
+  "ba90f6db3fd79f8b80826767": {
+    "ad_id": "ad_12",
+    "media_hash": "ba90f6db3fd79f8b80826767",
+    "media_files": [],
+    "media_type": "none",
+    "inspected_with_gemini": false,
+    "visual_summary": "No media file attached; text-only ad.",
+    "key_details": [],
+    "timestamps_or_frames": [],
+    "visible_text_or_offers": [
+      "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store."
+    ],
+    "language_observed": "unknown",
+    "model_used": null,
+    "error": null
+  },
+  "e2cbbad5e22e3f4af49dd059": {
+    "ad_id": "ad_13",
+    "media_hash": "e2cbbad5e22e3f4af49dd059",
+    "media_files": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A vertical short-form video advertisement for Starbucks Rewards featuring a woman holding an iced green Starbucks beverage, a person holding a smartphone and car keys outdoors, and a close-up of coffee crema with an app pickup-time selector UI overlay and call-to-action text.",
+    "key_details": [
+      "Woman wearing a dark green textured top and green nail polish smiles while holding out a clear Starbucks cup containing an iced green drink with whipped cream",
+      "Close-up of a hand with green nail polish wearing a blue denim jacket, holding a light-colored smartphone and car keys outdoors",
+      "Close-up background of brown foamy coffee crema with small bubbles",
+      "Starbucks app UI overlay showing a dark green Pickup time selector box and a white dropdown menu for scheduling pickup times",
+      "Caption indicator reading [FUNKY MUSIC] appears in the top right throughout the video",
+      "Ad copy provided: On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+      "CTA button provided: Install Now"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01: Woman holding an iced green Starbucks beverage; text overlay reads STARBUCKS REWARDS, [FUNKY MUSIC], and Coffee break? followed by We've got you. at 00:01",
+      "00:02-00:03: Hand in denim jacket holding a smartphone and car keys; text overlay reads Order ahead in the app",
+      "00:04-00:06: Close-up of foamy coffee crema; text overlay reads Pick the time that works for you, followed at 00:05-00:06 by a Pickup time UI showing 3-6 mins or schedule and time slot options ASAP in 3-6 mins, 11:10-11:15, and 11:15-11:20",
+      "00:07-00:09: Foamy coffee crema background with bottom disclaimer text and center text Download the app and join appearing at 00:08-00:09"
+    ],
+    "visible_text_or_offers": [
+      "STARBUCKS REWARDS",
+      "[FUNKY MUSIC]",
+      "Coffee break?",
+      "We've got you.",
+      "Order ahead in the app",
+      "Pick the time that works for you",
+      "Pickup time",
+      "3-6 mins or schedule",
+      "ASAP in 3-6 mins",
+      "11:10-11:15",
+      "11:15-11:20",
+      "Download the app and join",
+      "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details.",
+      "On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+      "Install Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "bcf8951f2e6bad9e7e7ce2e1": {
+    "ad_id": "ad_14",
+    "media_hash": "bcf8951f2e6bad9e7e7ce2e1",
+    "media_files": [
+      "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A vertical 9-second Starbucks Rewards promotional video on a cream background decorated with gold star graphics. It transitions through three scenes: a smartphone displaying the Starbucks app review order screen, three holiday beverages on a reflective surface, and two iced beverages beside a snowman cookie on a silver tray.",
+    "key_details": [
+      "Background is cream/beige with gold eight-pointed star graphics and dark green text.",
+      "Top banner displays 'STARBUCKS REWARDS' and a black caption badge reading '[HAPPY MUSIC]' throughout the video.",
+      "Smartphone UI screen shows '485★', 'Review order (2)', pickup store 'Circle C Ecarpment' (1.5 mi), pickup option 'In store', and pickup time '5-8 mins or reschedule', with three boxes labeled 'Label'.",
+      "Order items listed in the app UI are 'Iced Gingerbread Chai Latte' (Grande 16 fl oz, 310 calories, 200★ item, $5.45) and 'Iced Caffè Latte' (Grande 16 fl oz, 350 calories, 200★ item, $5.25).",
+      "Second scene features three holiday drinks: a red cup topped with whipped cream and golden sprinkles, a clear cup with whipped cream, dark sprinkles, and a green straw, and an iced beverage with spiced foam.",
+      "Third scene displays a silver metallic tray with a frosted snowman cookie wearing a red scarf between two iced beverages in holiday-patterned clear cups.",
+      "Provided ad copy: 'Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.'",
+      "Provided CTA button: 'Install Now'."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:02: Smartphone displaying the Starbucks app 'Review order (2)' screen; headline reads 'Order in the app' at 00:00 and expands to 'Order in the app & pay your way' at 00:01-00:02.",
+      "00:03-00:05: Three holiday Starbucks beverages on a reflective surface; headline 'Pay with cash, card or the app' appears at 00:04-00:05.",
+      "00:06-00:09: Silver tray with two iced beverages and a snowman cookie; headline 'Whatever you use, earn Rewards' fades in at 00:07, followed by fine print terms at 00:08-00:09."
+    ],
+    "visible_text_or_offers": [
+      "STARBUCKS REWARDS",
+      "[HAPPY MUSIC]",
+      "Order in the app & pay your way",
+      "485★",
+      "Review order (2) / Circle C Ecarpment 1.5 mi / In store / 5-8 mins or reschedule",
+      "Iced Gingerbread Chai Latte / Grande 16 fl oz / 310 calories / 200★ item / $5.45",
+      "Iced Caffè Latte / Grande 16 fl oz / 350 calories / 200★ item / $5.25",
+      "Pay with cash, card or the app",
+      "Whatever you use, earn Rewards",
+      "Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details.",
+      "Order ahead in the Starbucks app, pay the way you prefer, and earn Starbucks Rewards on eligible orders.",
+      "Install Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "0d1aa843101d942c80e4cf43": {
+    "ad_id": "ad_146",
+    "media_hash": "0d1aa843101d942c80e4cf43",
+    "media_files": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A 9-second vertical Starbucks Rewards promotional video featuring a smiling woman holding an iced green beverage in a clear Starbucks cup, a close-up of a hand holding a smartphone and car keys, and a macro shot of coffee foam with an interactive pickup-time UI overlay and calls to download the Starbucks app.",
+    "key_details": [
+      "Top persistent header displays 'STARBUCKS® REWARDS' next to a black rectangular '[FUNKY MUSIC]' caption badge.",
+      "00:00-00:01 shows a smiling woman wearing a green knit sweater and green nail polish holding a green iced drink in a clear Starbucks cup inside a car or indoor space.",
+      "00:02-00:03 shows a close-up outdoors of a hand with green nail polish, wearing a denim jacket, holding a light-colored smartphone and black car keys/key fob.",
+      "00:04-00:09 features a close-up background of golden-brown espresso crema/coffee foam with small bubbles.",
+      "00:05-00:06 displays a dark green UI card labeled 'Pickup time' with a clock icon, '3–6 mins or schedule', and a white dropdown menu listing 'ASAP in 3–6 mins', '11:10–11:15', and '11:15–11:20'.",
+      "00:07-00:09 includes small white legal text near the bottom above the final call to action.",
+      "Provided ad copy encourages choosing a pickup time in the Starbucks app at a participating store, paired with an 'Install Now' CTA button."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01: Woman holding iced green Starbucks drink; overlay text 'Coffee break?' then 'Coffee break? We've got you.'",
+      "00:02-00:03: Hand in denim jacket holding phone and keys; overlay text 'Order ahead in the app'",
+      "00:04-00:04: Coffee foam background; overlay text 'Pick the time that works for you'",
+      "00:05-00:06: Coffee foam background with 'Pickup time' UI selector showing '3–6 mins or schedule', 'ASAP in 3–6 mins', '11:10–11:15', and '11:15–11:20'",
+      "00:07-00:09: Coffee foam background with disclaimer text and overlay 'Download the app and join'"
+    ],
+    "visible_text_or_offers": [
+      "STARBUCKS® REWARDS",
+      "[FUNKY MUSIC]",
+      "Coffee break?",
+      "Coffee break? We've got you.",
+      "Order ahead in the app",
+      "Pick the time that works for you",
+      "Pickup time",
+      "3–6 mins or schedule",
+      "ASAP in 3–6 mins",
+      "11:10–11:15",
+      "11:15–11:20",
+      "Download the app and join",
+      "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details.",
+      "Ad copy: Choose a pickup time in the Starbucks app before you leave. On a tight break? Order in the Starbucks app and choose a pickup time at a participating store.",
+      "CTA button: Install Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "dcf8b2e47bb83e00581585ab": {
+    "ad_id": "ad_15",
+    "media_hash": "dcf8b2e47bb83e00581585ab",
+    "media_files": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A 9-second vertical Starbucks Rewards video ad featuring a woman holding an iced green beverage, a person holding a smartphone and keys while ordering ahead, and an animated pickup-time selection UI over a close-up of coffee crema, ending with a call to download the app and join.",
+    "key_details": [
+      "Brand header 'STARBUCKS® REWARDS' and caption '[FUNKY MUSIC]' appear at the top of the frame throughout the video.",
+      "00:00-00:01 shows a smiling woman wearing a green knit sweater and green nail polish holding a clear Starbucks cup filled with a green iced drink.",
+      "00:02-00:03 shows a person in a blue denim jacket with green nail polish holding a smartphone and car keys outdoors.",
+      "00:04-00:09 transitions to a macro shot of bubbling coffee crema.",
+      "00:05-00:06 displays a dark green UI box labeled 'Pickup time' with '3-6 mins or schedule' and selectable white dropdown options ('ASAP in 3-6 mins', '11:10-11:15', '11:15-11:20').",
+      "Ad copy states 'Need a coffee break? We've got you. Order in the app and pick the time that works for you.' with an 'Install Now' CTA button."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01: Woman holding iced green Starbucks drink; overlay text 'Coffee break?' expanding to 'Coffee break? We've got you.'",
+      "00:02-00:03: Close-up of hands in denim jacket holding smartphone and car keys; overlay text 'Order ahead in the app'",
+      "00:04-00:06: Macro coffee crema background; overlay text 'Pick the time that works for you' with interactive-style Pickup time UI menu (00:05-00:06)",
+      "00:07-00:09: Coffee crema background with bottom legal disclaimer; overlay text 'Download the app and join' (00:08-00:09)"
+    ],
+    "visible_text_or_offers": [
+      "STARBUCKS® REWARDS",
+      "[FUNKY MUSIC]",
+      "Coffee break? We've got you.",
+      "Order ahead in the app",
+      "Pick the time that works for you",
+      "Pickup time",
+      "3-6 mins or schedule",
+      "ASAP in 3-6 mins",
+      "11:10-11:15",
+      "11:15-11:20",
+      "Download the app and join",
+      "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details.",
+      "Need a coffee break? We've got you. Order in the app and pick the time that works for you.",
+      "Install Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "4b6f67f5068da04ac71ef368": {
+    "ad_id": "ad_16",
+    "media_hash": "4b6f67f5068da04ac71ef368",
+    "media_files": [
+      "media/starbucks/payment-and-rewards-1154833236943632.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A 9-second vertical promotional video for Starbucks Rewards featuring a cream background with gold star graphics, dark green text overlays, a smartphone app mockup showing an order review screen, and holiday-themed Starbucks beverages and a snowman cookie.",
+    "key_details": [
+      "Brand and program header 'STARBUCKS REWARDS' appears at the top throughout the video alongside a black '[HAPPY MUSIC]' closed-caption tag.",
+      "Smartphone UI screen displays '485★' at the top, 'Review order (2)', pickup location 'Circle C Ecarpment 1.5 mi', pickup method 'In store', and pickup time '5–8 mins or reschedule'.",
+      "Order items listed on the app screen: 'Iced Gingerbread Chai Latte' (Grande 16 fl oz, 310 calories, 200★ item, $5.45) and 'Iced Caffè Latte' (Grande 16 fl oz, 350 calories, 200★ item, $5.25).",
+      "Mid-video visual showcases three Starbucks holiday beverages: a red holiday cup topped with whipped cream and gold sprinkles, a clear cup with whipped cream, dark sprinkles, and a green straw, and an iced drink in a clear cup with holiday ribbon graphics.",
+      "Final scene displays a silver ribbed metallic tray holding an iced beverage in a holiday cup and a frosted snowman cookie with a red scarf, with a second iced beverage topped with dark powder to the right.",
+      "Ad copy accompanying the creative: 'Order in the app and pay your way: App, cash or card. Whatever you use, you earn Rewards. 🤩' with an 'Install Now' CTA button."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:00: Top header 'STARBUCKS REWARDS' with '[HAPPY MUSIC]' caption, headline 'Order in the app', and smartphone displaying the 'Review order (2)' screen.",
+      "00:01-00:02: Headline updates to 'Order in the app & pay your way' while the smartphone app screen remains visible.",
+      "00:03-00:05: Transition to three holiday Starbucks beverages; headline 'Pay with cash, card or the app' appears from 00:04 to 00:05.",
+      "00:06-00:09: Transition to two iced beverages and a snowman cookie on a silver tray; headline 'Whatever you use, earn Rewards' appears at 00:07-00:09, and fine print disclaimer appears at 00:08-00:09."
+    ],
+    "visible_text_or_offers": [
+      "STARBUCKS REWARDS",
+      "[HAPPY MUSIC]",
+      "Order in the app",
+      "Order in the app & pay your way",
+      "485★",
+      "Review order (2)",
+      "Circle C Ecarpment 1.5 mi",
+      "In store",
+      "5–8 mins or reschedule",
+      "Iced Gingerbread Chai Latte - Grande 16 fl oz - 310 calories - 200★ item - $5.45",
+      "Iced Caffè Latte - Grande 16 fl oz - 350 calories - 200★ item - $5.25",
+      "Pay with cash, card or the app",
+      "Whatever you use, earn Rewards",
+      "Must be a Starbucks Rewards member to earn benefits. At participating stores. Restrictions apply. See Starbucks.com/rewards/terms for program details.",
+      "Install Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "fa8e353fed09bd09aa4b50cc": {
+    "ad_id": "ad_17",
+    "media_hash": "fa8e353fed09bd09aa4b50cc",
+    "media_files": [
+      "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A close-up vertical image of a young man with short dark hair and a trimmed beard, wearing a blue crew-neck t-shirt and a silver necklace, holding a Dunkin' croissant breakfast sandwich in a white paper wrapper in his right hand and a clear plastic Dunkin' iced coffee cup with an orange straw in his left hand, standing in front of a cream-colored paneled door with white text overlaid in the center.",
+    "key_details": [
+      "Subject is a man with dark hair, dark eyebrows, and short facial hair looking down toward the sandwich.",
+      "Subject wears a dusty blue t-shirt and a silver chain necklace with a cross pendant.",
+      "Right hand holds a croissant sandwich with visible egg inside a white Dunkin' paper wrapper patterned with faint beige icons and orange 'DUNKIN'' lettering.",
+      "Left hand holds a clear plastic cup filled with iced coffee, a clear lid, an orange straw, and vertical white 'DUNKIN'' branding.",
+      "Background consists of a light beige or cream paneled exterior door and frame.",
+      "No CTA button is present in the provided metadata."
+    ],
+    "timestamps_or_frames": [
+      "Single static image frame"
+    ],
+    "visible_text_or_offers": [
+      "Overlay text: trying Dunkin's $6 Meal Deal",
+      "Wrapper text: DUNKIN', JOE",
+      "Cup text: DUNKIN' (plus illegible small vertical legal text)",
+      "Ad copy: Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "0a2502683a9214881b81a4e9": {
+    "ad_id": "ad_192",
+    "media_hash": "0a2502683a9214881b81a4e9",
+    "media_files": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A 9-second vertical promotional video for Starbucks Rewards featuring upbeat funky music, lifestyle shots of a woman with a green iced beverage and a person holding a smartphone with keys, followed by a close-up of coffee crema overlaid with an app pickup-time selection UI and a call to download the app.",
+    "key_details": [
+      "Brand header 'STARBUCKS® REWARDS' and closed-caption tag '[FUNKY MUSIC]' appear near the top of the frame throughout the video.",
+      "Woman with long green-painted nails wearing a green knit top smiles while holding a clear plastic Starbucks cup filled with a green iced beverage.",
+      "Person wearing a blue denim jacket with green-painted nails holds a light-colored smartphone and a keyring with car key fobs outdoors.",
+      "Close-up background of bubbly brown coffee crema is used for the UI demonstration and closing screen.",
+      "Simulated mobile UI displays a dark green 'Pickup time' selector ('3–6 mins or schedule' with clock icon and chevron arrows) and a white dropdown showing 'ASAP in 3-6 mins', '11:10-11:15', and '11:15-11:20'.",
+      "Ad copy provided: 'Order in the Starbucks app and choose a pickup time at a participating store.' with CTA button 'Learn More'."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01: Smiling woman holding a green iced Starbucks beverage; text overlay reads 'Coffee break?' then 'Coffee break? We've got you.'",
+      "00:02-00:03: Close-up of hands in a denim jacket holding a smartphone and keys; text overlay reads 'Order ahead in the app'.",
+      "00:04-00:06: Coffee crema background with text 'Pick the time that works for you'; at 00:05-00:06, a 'Pickup time' UI overlay animates to show '3–6 mins or schedule', 'ASAP in 3-6 mins', '11:10-11:15', and '11:15-11:20'.",
+      "00:07-00:09: Coffee crema background with bottom disclaimer text; at 00:08-00:09, main text overlay reads 'Download the app and join'."
+    ],
+    "visible_text_or_offers": [
+      "STARBUCKS® REWARDS",
+      "[FUNKY MUSIC]",
+      "Coffee break? We've got you.",
+      "Order ahead in the app",
+      "Pick the time that works for you",
+      "Pickup time",
+      "3–6 mins or schedule",
+      "ASAP in 3-6 mins",
+      "11:10-11:15",
+      "11:15-11:20",
+      "Download the app and join",
+      "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details.",
+      "Order in the Starbucks app and choose a pickup time at a participating store.",
+      "Learn More"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "20b6f05a3d7273dcd8278162": {
+    "ad_id": "ad_193",
+    "media_hash": "20b6f05a3d7273dcd8278162",
+    "media_files": [
+      "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A short vertical promotional video for Starbucks Rewards featuring a smiling woman in a car holding an iced green beverage, a person outdoors holding a smartphone and keys, and a close-up of coffee crema overlaid with an interactive pickup time selector UI and calls to download the app.",
+    "key_details": [
+      "Top header 'STARBUCKS® REWARDS' and audio caption '[FUNKY MUSIC]' remain visible throughout the video.",
+      "00:00-00:01: A smiling woman in a green knit sweater with green manicured nails sits inside a car holding a clear Starbucks cup with a green iced beverage.",
+      "00:02-00:03: Close-up outdoors shot of a person in a denim jacket with green nails holding a light-colored smartphone and a keyring with car keys/fob.",
+      "00:04-00:09: Close-up macro background of foamy brown coffee crema with small bubbles.",
+      "00:05-00:06: Animated UI overlay showing a dark green 'Pickup time' selector ('3–6 mins or schedule') and an expanding white dropdown list with options 'ASAP in 3–6 mins', '11:10–11:15', and '11:15–11:20'.",
+      "00:07-00:09: Fine print disclaimer appears at the bottom alongside the final headline."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01: Woman in car holding green iced Starbucks drink; overlay text 'Coffee break?' expanding to 'Coffee break? We've got you.'",
+      "00:02-00:03: Hands holding smartphone and car keys; overlay text 'Order ahead in the app'.",
+      "00:04-00:06: Coffee crema background with text 'Pick the time that works for you' and animated 'Pickup time' dropdown UI appearing at 00:05 and expanding at 00:06.",
+      "00:07-00:09: Coffee crema background with bottom disclaimer text and 'Download the app and join' text appearing at 00:08-00:09."
+    ],
+    "visible_text_or_offers": [
+      "STARBUCKS® REWARDS",
+      "[FUNKY MUSIC]",
+      "Coffee break? We've got you.",
+      "Order ahead in the app",
+      "Pick the time that works for you",
+      "Pickup time",
+      "3–6 mins or schedule",
+      "ASAP in 3–6 mins",
+      "11:10–11:15",
+      "11:15–11:20",
+      "Download the app and join",
+      "At participating stores. Restrictions apply. See starbucks.com/rewards/terms for details.",
+      "Ad copy: Order in the Starbucks app and choose a pickup time at a participating store.",
+      "CTA button: Install Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "110743edd632f4986e7ccc27": {
+    "ad_id": "ad_162",
+    "media_hash": "110743edd632f4986e7ccc27",
+    "media_files": [],
+    "media_type": "none",
+    "inspected_with_gemini": false,
+    "visual_summary": "No media file attached; text-only ad.",
+    "key_details": [],
+    "timestamps_or_frames": [],
+    "visible_text_or_offers": [
+      "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar"
+    ],
+    "language_observed": "unknown",
+    "model_used": null,
+    "error": null
+  },
+  "6b7ca8a4c53602ea8ed46ac7": {
+    "ad_id": "ad_163",
+    "media_hash": "6b7ca8a4c53602ea8ed46ac7",
+    "media_files": [],
+    "media_type": "none",
+    "inspected_with_gemini": false,
+    "visual_summary": "No media file attached; text-only ad.",
+    "key_details": [],
+    "timestamps_or_frames": [],
+    "visible_text_or_offers": [
+      "Open the preview and check both publishing destinations.\nSchedule a test post\nOpen on the calendar"
+    ],
+    "language_observed": "unknown",
+    "model_used": null,
+    "error": null
+  },
+  "cb7d1a91799b8779229d46a9": {
+    "ad_id": "ad_58",
+    "media_hash": "cb7d1a91799b8779229d46a9",
+    "media_files": [],
+    "media_type": "none",
+    "inspected_with_gemini": false,
+    "visual_summary": "No media file attached; text-only ad.",
+    "key_details": [],
+    "timestamps_or_frames": [],
+    "visible_text_or_offers": [
+      "Schedule a test post\nOpen on the calendar"
+    ],
+    "language_observed": "unknown",
+    "model_used": null,
+    "error": null
+  },
+  "cc61a6aaa498e289d85c9708": {
+    "ad_id": "ad_59",
+    "media_hash": "cc61a6aaa498e289d85c9708",
+    "media_files": [],
+    "media_type": "none",
+    "inspected_with_gemini": false,
+    "visual_summary": "No media file attached; text-only ad.",
+    "key_details": [],
+    "timestamps_or_frames": [],
+    "visible_text_or_offers": [
+      "Schedule a test post\nOpen on the calendar\nScheduling checklist"
+    ],
+    "language_observed": "unknown",
+    "model_used": null,
+    "error": null
+  },
+  "09fb7bf08ba8b9adfeef8ab5": {
+    "ad_id": "ad_60",
+    "media_hash": "09fb7bf08ba8b9adfeef8ab5",
+    "media_files": [],
+    "media_type": "none",
+    "inspected_with_gemini": false,
+    "visual_summary": "No media file attached; text-only ad.",
+    "key_details": [],
+    "timestamps_or_frames": [],
+    "visible_text_or_offers": [
+      "Schedule a test post\nOpen on the scheduled post preview"
+    ],
+    "language_observed": "unknown",
+    "model_used": null,
+    "error": null
+  },
+  "41ce7aaee170ce18aa5b7360": {
+    "ad_id": "ad_61",
+    "media_hash": "41ce7aaee170ce18aa5b7360",
+    "media_files": [],
+    "media_type": "none",
+    "inspected_with_gemini": false,
+    "visual_summary": "No media file attached; text-only ad.",
+    "key_details": [],
+    "timestamps_or_frames": [],
+    "visible_text_or_offers": [
+      "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist"
+    ],
+    "language_observed": "unknown",
+    "model_used": null,
+    "error": null
+  },
+  "515cea08639a86ea4dcd7298": {
+    "ad_id": "ad_62",
+    "media_hash": "515cea08639a86ea4dcd7298",
+    "media_files": [],
+    "media_type": "none",
+    "inspected_with_gemini": false,
+    "visual_summary": "No media file attached; text-only ad.",
+    "key_details": [],
+    "timestamps_or_frames": [],
+    "visible_text_or_offers": [
+      "Schedule your launch announcement once. Then check that it has gone live on both of your assigned channels."
+    ],
+    "language_observed": "unknown",
+    "model_used": null,
+    "error": null
+  },
+  "b3d13dbc64cac3dcc978e348": {
+    "ad_id": "ad_157",
+    "media_hash": "b3d13dbc64cac3dcc978e348",
+    "media_files": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A single static photograph showing a woman in side profile facing right, wearing a black long-sleeve top, a black headband, a green earplug, and a gold hoop earring, with long reddish-brown braids. She is using both hands to hold the textured metallic front panel of an NVIDIA server unit mounted in a dark data center rack.",
+    "key_details": [
+      "Woman with long reddish-brown braided hair, black headband, lime-green earplug, gold hoop earring, and black long-sleeve shirt",
+      "Both hands gripping the left and right edges of a textured silver-and-gold-toned server front panel",
+      "Dark server rack with stacked black horizontal slots to the left and below the unit being handled",
+      "Two stacked textured metallic server units visible on the right, plus the top edge of a third unit at the bottom right",
+      "Vertical glossy strip on the left side of each unit featuring the NVIDIA logo and wordmark"
+    ],
+    "timestamps_or_frames": [
+      "Static single image (ai-factory-build-1713723466935127.jpg)"
+    ],
+    "visible_text_or_offers": [
+      "Image text (vertical on server units): NVIDIA",
+      "Ad copy: Start here if you are planning AI factory infrastructure. Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you'll need to make.",
+      "CTA button: Learn more"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "ad233ca33dee02566f072af9": {
+    "ad_id": "ad_144",
+    "media_hash": "ad233ca33dee02566f072af9",
+    "media_files": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A vertical static image with a light gray background showing a woman standing in the foreground on the right with her arms crossed, holding a black cordless drill, while a young child sits on the floor in the background playing with wooden blocks in front of a white dresser.",
+    "key_details": [
+      "Woman in foreground wearing a dark red knit cardigan, blue floral top, maroon pants, gold necklace, hoop earrings, and rings",
+      "Woman holds a black cordless power drill with a bit attached",
+      "White four-drawer dresser in the background on the left with a small lit white table lamp on top",
+      "Young child sitting on the gray floor in front of the dresser, wearing a striped long-sleeve shirt and blue jeans, playing with multicolored wooden blocks",
+      "Large white sans-serif text overlaid in the upper half of the image"
+    ],
+    "timestamps_or_frames": [
+      "Single static image"
+    ],
+    "visible_text_or_offers": [
+      "Anchoring furniture keeps homes safer",
+      "Check your dresser model before requesting the free anchoring kit.",
+      "Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+      "See Details"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "7e944e9df3b637742aa8ed1f": {
+    "ad_id": "ad_174",
+    "media_hash": "7e944e9df3b637742aa8ed1f",
+    "media_files": [
+      "media/puma/app-early-access-1829335934289583.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A still lifestyle image set inside a room with textured yellow-beige walls, featuring two models wearing PUMA apparel and red sneakers alongside retro props including a silver boombox on a wooden bench, wall posters of hairstyles and portraits, a red speaker cabinet, and a rolling utility cart topped with an electric fan. A large white PUMA jumping cat logo appears in the top-left corner.",
+    "key_details": [
+      "Top-left corner displays a solid white PUMA leaping cat logo.",
+      "Left foreground shows a vertical wall edge with partially visible green painted markings.",
+      "On the left, a silver retro boombox sits on a rustic wooden bench beneath two rectangular portrait/hairstyle posters on the wall.",
+      "Standing in the background center-left is a Black woman with an afro and patterned headband, wearing a cropped dark top with orange-red striped sleeves, a red plaid long skirt, and red sneakers.",
+      "Seated on a red speaker box in the foreground center-right is a Black man wearing a dark baseball cap, a dark patterned tracksuit with orange side stripes and a small yellow PUMA logo on the hip, a red-orange graphic t-shirt, and red sneakers with white PUMA formstrips and yellow midsole details.",
+      "Two additional portrait posters are pinned high on the wall to the right of the seated model.",
+      "On the far right, a dark three-tier metal rolling cart holds a white-and-blue desk fan on its top shelf."
+    ],
+    "timestamps_or_frames": [
+      "Single static image frame (app-early-access-1829335934289583.jpg)"
+    ],
+    "visible_text_or_offers": [
+      "Ad copy: Check the PUMA app for products you can order during the drop. Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+      "CTA button: Install Now",
+      "Top-left visual logo: PUMA leaping cat icon (no text)",
+      "Posters on wall contain small stylized header text that is not clearly legible"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "de3cc0e81824d62d52360b07": {
+    "ad_id": "ad_54",
+    "media_hash": "de3cc0e81824d62d52360b07",
+    "media_files": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A static marketing image on a soft, out-of-focus muted green and gray gradient background. The white Ramp logo sits in the top-left corner above a white headline and subheadline. In the lower half, three overlapping white rounded-rectangle UI cards display AI spend metrics, including weekly spend, a blue gradient progress bar for Claude Opus 4.6, highest spend, and total tokens consumed.",
+    "key_details": [
+      "Background is a blurred muted olive-green and charcoal-gray gradient.",
+      "Top-left corner displays the white 'ramp' wordmark and curved ramp icon.",
+      "Main white UI card displays '$884K spent this week', 'Claude Opus 4.6', '$598,400', and a horizontal progress bar filled roughly two-thirds with a light-to-medium blue gradient on a light gray track.",
+      "Upper-right overlapping white card shows a light gray circle containing the black 'A\\' icon, 'Opus 4.6', and 'Highest spend'.",
+      "Bottom overlapping white card shows '984M' and 'Total tokens consumed'.",
+      "No people, physical products, or store addresses are shown."
+    ],
+    "timestamps_or_frames": [
+      "Single static image frame"
+    ],
+    "visible_text_or_offers": [
+      "ramp",
+      "AI costs.",
+      "Clearer ownership.",
+      "See spend by team, project or key where available.",
+      "$884K spent this week",
+      "Claude Opus 4.6",
+      "$598,400",
+      "A\\",
+      "Opus 4.6",
+      "Highest spend",
+      "984M",
+      "Total tokens consumed",
+      "Ad copy: Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+      "CTA button: Learn More"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "07602265dbeb19ff74fda0b1": {
+    "ad_id": "ad_158",
+    "media_hash": "07602265dbeb19ff74fda0b1",
+    "media_files": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A vertical static photograph showing a woman in side profile installing or handling a silver-grey textured front bezel on a black server rack containing NVIDIA hardware.",
+    "key_details": [
+      "A Black woman in right-side profile with long reddish-brown braided hair, a black headband, a light green earplug in her right ear, a gold hoop earring, and a black long-sleeved top.",
+      "Both of her hands are gripping the left and right edges of a square, textured light-grey/silver metallic server panel mounted in a black rack.",
+      "Two full silver-grey textured panels are stacked vertically on the right side of the frame, with a third panel partially visible at the bottom.",
+      "Each visible upper panel has a vertical glossy strip on its left side displaying the NVIDIA eye logo and vertical NVIDIA lettering.",
+      "Behind the panels is a dark grey and black server rack with horizontal slotted bays."
+    ],
+    "timestamps_or_frames": [
+      "Single static image (no video timestamps or carousel frames)"
+    ],
+    "visible_text_or_offers": [
+      "NVIDIA (vertical logo and text on server panels in image)"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "d277ac41edc38f30608ec074": {
+    "ad_id": "ad_100",
+    "media_hash": "d277ac41edc38f30608ec074",
+    "media_files": [
+      "media/puma/app-early-access-1829335934289583.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A still promotional image showing two models in a vintage-styled room with weathered yellow walls, wearing PUMA-branded apparel and red sneakers, with a large white PUMA leaping cat logo in the top-left corner.",
+    "key_details": [
+      "Top-left corner displays a large white PUMA leaping cat logo.",
+      "A man sits in the right-center foreground on a red speaker box, wearing a dark cap, a dark patterned tracksuit with orange-red side stripes, a red t-shirt with a yellow-and-red chest crest, and red sneakers featuring a white formstrip and yellow-and-black sole details.",
+      "A woman stands behind him against the wall, wearing a patterned headband, a dark cropped long-sleeve top with red stripes on the sleeves, a long red plaid skirt, and red sneakers.",
+      "On the left side, a silver retro boombox sits on a rustic wooden bench beneath two framed hairstyle posters on the wall.",
+      "On the right side, a small desk fan sits atop a dark multi-tiered rolling utility cart, with two unframed portrait posters hanging on the wall to the upper right.",
+      "A partial foreground wall on the far left shows green painted lettering or shapes."
+    ],
+    "timestamps_or_frames": [
+      "Single static image (no video timestamps or multiple carousel frames)"
+    ],
+    "visible_text_or_offers": [
+      "Ad copy: Early Access and much more are waiting for you on the PUMA App PUMA APP",
+      "CTA button: Install Now",
+      "Small illegible text on the light blue hairstyle poster on the left wall"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "8befbd727774c29e99505d56": {
+    "ad_id": "ad_160",
+    "media_hash": "8befbd727774c29e99505d56",
+    "media_files": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A static marketing image for Ramp set against a softly blurred olive-green and muted gray gradient background. White text in the upper section displays the brand logo, headline, and subheadline, while the lower section features three overlapping white UI cards illustrating AI spending metrics, including weekly spend, a progress bar for Claude Opus 4.6, highest spend model, and total tokens consumed.",
+    "key_details": [
+      "Top-left corner displays the white 'ramp' wordmark and curved upward-right arrow logo.",
+      "Blurred background transitions across dark gray-green, muted olive green, and soft lighter green tones.",
+      "Large white rounded-rectangle UI card shows '$884K spent this week', 'Claude Opus 4.6' paired with '$598,400', and a horizontal progress bar filled roughly three-quarters with a pale-to-bright blue gradient inside a light gray track.",
+      "Upper-right overlapping white card shows a light gray circular badge with a black 'A\\' icon above 'Opus 4.6' and 'Highest spend'.",
+      "Bottom overlapping white card displays '984M' above 'Total tokens consumed'.",
+      "No people, physical products, or video elements are present in this static image."
+    ],
+    "timestamps_or_frames": [
+      "Single static image (no video timestamps or carousel frames)"
+    ],
+    "visible_text_or_offers": [
+      "ramp",
+      "AI costs.",
+      "Clearer ownership.",
+      "See spend by team, project or key where available.",
+      "$884K spent this week",
+      "Claude Opus 4.6",
+      "$598,400",
+      "A\\",
+      "Opus 4.6",
+      "Highest spend",
+      "984M",
+      "Total tokens consumed",
+      "Ad copy: See which team owns a charge before your next AI-spend review. Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.",
+      "CTA button: Learn More"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "35b65c75bfa01098bacb7ec8": {
+    "ad_id": "ad_97",
+    "media_hash": "35b65c75bfa01098bacb7ec8",
+    "media_files": [
+      "media/puma/app-early-access-1829335934289583.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A static marketing image set in a room with distressed yellow-ochre walls, featuring two models wearing PUMA apparel and red sneakers alongside retro props, with a white PUMA logo overlaid in the top-left corner.",
+    "key_details": [
+      "Top-left overlay features a large white leaping PUMA cat logo.",
+      "On the left, a silver retro boombox sits on a rustic wooden bench, and a partially visible foreground wall has green painted markings.",
+      "A standing Black woman with an afro and headband wears a cropped dark top with orange-red sleeve stripes, a red plaid maxi skirt, and red sneakers.",
+      "A seated Black man wearing a black cap, a dark patterned tracksuit with orange side stripes, a red graphic t-shirt, and red sneakers with white side stripes and yellow midsole accents sits on a weathered red speaker cabinet.",
+      "On the right, a dark grey metal rolling cart holds a white-and-blue desk fan on its top shelf.",
+      "Four portrait-style posters hang on the back wall, with another framed picture partially visible behind the seated man."
+    ],
+    "timestamps_or_frames": [
+      "Static single image (no video timestamps or carousel frames)."
+    ],
+    "visible_text_or_offers": [
+      "Visual overlay: White PUMA cat logo (no legible text in the image itself; small poster text is illegible).",
+      "Ad copy: \"Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.\"",
+      "CTA button: \"Install Now\""
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "f5e2db283ca0e63172b8c4dd": {
+    "ad_id": "ad_23",
+    "media_hash": "f5e2db283ca0e63172b8c4dd",
+    "media_files": [
+      "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A vertical purple marketing video featuring white snow-like dots and a gold dashed border. Text at the top reads 'Send a free gift secretly to someone special.' A paper-cut style illustration of Santa Claus with a red hat, white beard, and a red-gloved finger held to his lips in a shushing gesture slides in from the right and settles in the center. Below Santa are the gold Cadbury logo, white 'Secret Santa' script, a search prompt, and promotional terms.",
+    "key_details": [
+      "Purple background with falling white dots and a gold dashed border",
+      "Paper-craft style Santa Claus face with stitched detailing, white beard and mustache, red hat, and a red gloved hand making a shushing gesture",
+      "Gold 'Cadbury' script logo paired with white 'Secret Santa' lettering",
+      "Provided ad copy: 'What if you could send a free gift, in secret, to someone special? Look out for a poster near you…'",
+      "Provided CTA button: 'Learn More'"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:00: Purple background with white dots, gold dashed border, muted top headline text, Cadbury Secret Santa branding, search callout, and fine print; no Santa character present",
+      "00:01-00:03: Top headline brightens to light lavender-white as the Santa Claus graphic enters from the right edge",
+      "00:04-00:09: Santa Claus graphic is centered below the headline, holding a red-gloved finger to his lips while white dots continue around him"
+    ],
+    "visible_text_or_offers": [
+      "Send a free gift secretly to someone special.",
+      "Cadbury Secret Santa",
+      "Search Cadbury Secret Santa",
+      "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/mobile number. Visit - www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice.",
+      "What if you could send a free gift, in secret, to someone special? Look out for a poster near you…",
+      "Learn More"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "cb12d33f7b5105d0e4543a65": {
+    "ad_id": "ad_20",
+    "media_hash": "cb12d33f7b5105d0e4543a65",
+    "media_files": [
+      "media/lindt/christmas-gifts-delivered-1155160400293009.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A single static vertical image showing a decorated Christmas tree with wrapped gift boxes at its base inside a red room with curtains and a reflective tan floor, overlaid with gold Lindt branding and promotional text.",
+    "key_details": [
+      "Background features a red paneled wall, dark red curtains on the left, a partial green garland with red and gold baubles on the right, and a glossy golden-tan floor.",
+      "Centerpiece is a green Christmas tree topped with a gold five-pointed star, lit with warm white lights, and decorated with red and gold spherical ornaments.",
+      "A wide red ribbon spirals around the tree displaying the Lindt logo and crest in light gold.",
+      "At the base of the tree are eight visible wrapped gift boxes in rectangular and round shapes in shades of red, dark green, and gold, tied with red ribbons and bows (several ribbons show repeated Lindt branding).",
+      "Gold overlay text appears across the middle of the tree with the cursive Lindt logo and dragon crest above three lines of serif text.",
+      "Provided ad copy mentions Christmas gifts wrapped, ready, and delivered straight to their door, paired with a Shop Now CTA button."
+    ],
+    "timestamps_or_frames": [
+      "Single static image (no video timestamps or carousel frames)"
+    ],
+    "visible_text_or_offers": [
+      "Image overlay: Lindt",
+      "Image overlay: Chocolate Gifts Delivered to your Door",
+      "Tree and gift ribbons: Lindt",
+      "Ad copy: 🎁🍫 Find something they'll love this Christmas. Wrapped, ready and delivered straight to their door. Gifts they'll actually love Beautifully wrapped gifts",
+      "CTA button: Shop Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "137ac702231dd03558d58fd5": {
+    "ad_id": "ad_71",
+    "media_hash": "137ac702231dd03558d58fd5",
+    "media_files": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A static vertical marketing graphic for Amul featuring a light blue upper background and a dark blue lower background. The upper half displays the Amul logo, a green vegetarian symbol, two blue cloud graphics, and an image of a glass-fronted Amul Ice-cream Parlour storefront with yellow armchairs and blue chairs visible inside. The lower dark blue half displays bold white headline text, a store address in Sambhajinagar, and four circular ice cream and popsicle icon badges in pink, purple, light blue, and orange.",
+    "key_details": [
+      "Top-left corner displays the blue Amul logo with the tagline 'Real Milk. Real Ice Cream.'",
+      "Top-right corner displays a standard green vegetarian mark (green dot inside a green-bordered white square).",
+      "Two dark blue cloud graphics appear on the light blue upper background, one near the top-left logo and one overlapping the top-right corner of the storefront.",
+      "The storefront fascia is dark blue with white text 'Amul' and 'अमूल', alongside a red overlapping circular badge reading 'Ice-cream Parlour'.",
+      "Inside the glass storefront, four mustard-yellow rounded armchairs, small round tables, dark blue chairs, a glass display counter, menu boards on the left wall, and wall posters reading 'The Taste of India' and 'Real Milk Real Ice-cream' on the right are visible.",
+      "Four circular icon badges appear on the dark blue lower half: a pink circle with a dark blue ice cream cup on the left, a light purple circle with two dark blue ice popsicles on the right, a subtle medium-blue ice cream cup with a spoon above the address, and a partially cropped orange circle with a dark blue ice cream cup with a spoon at the bottom center.",
+      "The provided ad copy references 'Panchvati, Nashik' and a 'Learn more' CTA button, while the address printed on the image itself specifies 'WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136'."
+    ],
+    "timestamps_or_frames": [
+      "Single static image (no video timestamps or carousel frames)"
+    ],
+    "visible_text_or_offers": [
+      "Amul",
+      "Real Milk. Real Ice Cream.",
+      "अमूल",
+      "Ice-cream Parlour",
+      "The Taste of India",
+      "Real Milk Real Ice-cream",
+      "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+      "Ad copy: In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+      "CTA button: Learn more"
+    ],
+    "language_observed": "English and Hindi (Devanagari script 'अमूल')",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "b01719caf50d089837d8f20b": {
+    "ad_id": "ad_47",
+    "media_hash": "b01719caf50d089837d8f20b",
+    "media_files": [
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A single static photograph looking down an aisle inside a data center, featuring a long row of black server racks on the left containing stacked gold-toned compute units, white perforated raised flooring, linear overhead LED lighting, and dark glass double doors at the far end of the corridor.",
+    "key_details": [
+      "Left side shows multiple adjacent black server racks extending in perspective down the aisle",
+      "Several racks house vertical stacks of three square gold-colored textured server front panels",
+      "Above the gold panels are black rack-mounted units, networking hardware, green indicator lights, and thin green cables",
+      "Flooring consists of light gray and white perforated raised floor tiles",
+      "Ceiling features a metallic grid structure with bright white linear light fixtures running horizontally and along the top edge of the racks",
+      "Dark glass double doors appear at the end of the aisle",
+      "No people or overlaid graphics appear in the image"
+    ],
+    "timestamps_or_frames": [
+      "Static image (single frame)"
+    ],
+    "visible_text_or_offers": [
+      "Ad copy: \"Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.\"",
+      "CTA button: \"Download\"",
+      "No legible text overlays appear on the image itself"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "f94000c55097a951814f1a04": {
+    "ad_id": "ad_09",
+    "media_hash": "f94000c55097a951814f1a04",
+    "media_files": [
+      "media/target/apple-watch-series-12-1413050974101019.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A vertical static product advertisement on a light gray background featuring two views of a dark metallic Apple Watch Series 12 with a matching mesh loop band. A red badge at the top reads 'New', followed by headline text above the watches, the Apple Watch Series 12 logo lockup below, and small disclaimer text at the bottom.",
+    "key_details": [
+      "Top center features a red badge with white text reading 'New'.",
+      "Two views of a dark bronze/brown Apple Watch with a dark metallic mesh band are positioned in the center.",
+      "The left watch shows the back casing with illuminated green optical sensor lights.",
+      "The right watch displays a dark red heart rate screen showing a heart icon, the number '62', the time '10:09', and a red waveform graph.",
+      "No people, store addresses, or Target branding are visible inside the image itself.",
+      "Provided ad copy references a 5% savings offer with Target Circle Card and availability at Target, paired with a 'Shop Now' CTA button."
+    ],
+    "timestamps_or_frames": [
+      "Single static image (no video timestamps or carousel frames)"
+    ],
+    "visible_text_or_offers": [
+      "New",
+      "The most accurate heart rate sensing in a wearable.",
+      "10:09",
+      "62",
+      "WATCH SERIES 12",
+      "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later. Apple-conducted study of heart rate accuracy, July-Aug. 2026, using wearables commercially available as of June 2026. Visit http://apple.com/HRAccuracy",
+      "Ad copy: Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+      "CTA button: Shop Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "cd413b94dd3fa81e5a1ed5d2": {
+    "ad_id": "ad_167",
+    "media_hash": "cd413b94dd3fa81e5a1ed5d2",
+    "media_files": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A static marketing graphic for Amul featuring a storefront view of an Amul Ice-cream Parlour on a light blue background with clouds at the top, and a dark blue lower panel displaying a headline, a Maharashtra store address, and circular ice cream icons.",
+    "key_details": [
+      "Top-left corner shows the dark blue Amul logo with the tagline 'Real Milk. Real Ice Cream.'",
+      "Top-right corner displays a green vegetarian symbol (green dot inside a green square outline).",
+      "Two dark blue cloud illustrations appear on the light blue upper background, one near the top-left logo and one overlapping the upper-right edge of the storefront.",
+      "The storefront image shows a dark blue signboard with 'Amul' in English, 'अमूल' in Hindi, and a red badge reading 'Ice-cream Parlour'.",
+      "Inside the glass-fronted parlour are four yellow-orange rounded armchairs, small round tables, dark blue chairs, display freezers, wall menus, and wall graphics reading 'The Taste of India' and 'Real Milk Real Ice-cream'.",
+      "The dark blue lower half includes three decorative circular badges: a pink circle on the left with a dark blue ice cream cup icon, a lavender circle on the right with two dark blue popsicle icons, and an orange circle at the bottom center with an ice cream sundae cup and spoon icon.",
+      "A faint translucent ice cream cup icon sits centered between the main headline and the address text.",
+      "The address shown inside the image is in Sambhajinagar, Maharashtra, while the provided ad copy references Panchvati, Nashik and includes a 'Learn more' CTA button."
+    ],
+    "timestamps_or_frames": [
+      "Single static image"
+    ],
+    "visible_text_or_offers": [
+      "Amul",
+      "Real Milk. Real Ice Cream.",
+      "अमूल",
+      "Ice-cream Parlour",
+      "The Taste of India",
+      "Real Milk Real Ice-cream",
+      "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+      "Ad copy: Visit the Panchvati parlour in Nashik for this campaign. In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+      "CTA button: Learn more"
+    ],
+    "language_observed": "English and Hindi",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "2a1e019c873c70a88576c817": {
+    "ad_id": "ad_56",
+    "media_hash": "2a1e019c873c70a88576c817",
+    "media_files": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A static marketing image for Ramp featuring white headline text over a soft-focus dark olive green and slate gray background, paired with a layered white UI card graphic illustrating weekly AI token spending metrics.",
+    "key_details": [
+      "Background consists of an out-of-focus gradient in muted olive green, dark green, and slate gray tones.",
+      "Top-left corner displays the white Ramp wordmark and curved upward-angled icon.",
+      "Upper-middle area contains two-line white headline text above a smaller light-gray subheadline.",
+      "Lower half displays a central white rectangular UI card containing '$884K spent this week', a row reading 'Claude Opus 4.6' on the left and '$598,400' on the right, and a horizontal bar with a light-to-medium blue gradient fill against a light gray track.",
+      "A smaller white card overlaps the top-right corner of the main card, featuring a light gray circular badge with the black Anthropic 'A\\' mark, 'Opus 4.6', and 'Highest spend'.",
+      "A second smaller white card overlaps the bottom-left edge of the main card, displaying '984M' above 'Total tokens consumed'.",
+      "Provided campaign metadata specifies ad copy and a 'Learn More' CTA button outside the image graphic itself."
+    ],
+    "timestamps_or_frames": [
+      "Single static image (no video timestamps or carousel frames)"
+    ],
+    "visible_text_or_offers": [
+      "ramp",
+      "AI costs.",
+      "Clearer ownership.",
+      "See spend by team, project or key where available.",
+      "A\\",
+      "Opus 4.6",
+      "Highest spend",
+      "$884K spent this week",
+      "Claude Opus 4.6",
+      "$598,400",
+      "984M",
+      "Total tokens consumed",
+      "Ad copy: Bring clearer ownership to connected AI spend. Ramp Token Spend Management helps teams investigate cost by team, project or key where available.",
+      "CTA button: Learn More"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-4-hydrogen",
+    "error": null
+  },
+  "6114483e06b00b238cd488cd": {
+    "ad_id": "ad_06",
+    "media_hash": "6114483e06b00b238cd488cd",
+    "media_files": [
+      "media/target/apple-holiday-assortment-1332346628909092.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement displaying an assortment of Apple products including three iPhones in different colored cases at the top, and an iPad with keyboard and an AirTag inside two green squares below.",
+    "key_details": [
+      "Three iPhones shown at the top: one in an orange/white case, one in a solid black case, and one in a yellow case",
+      "An iPad attached to a white keyboard dock displayed in a green square",
+      "An Apple AirTag displayed in a second green square",
+      "Headline text at the top reading 'Give the gift of whoa!'"
+    ],
+    "timestamps_or_frames": [
+      "Static frame"
+    ],
+    "visible_text_or_offers": [
+      "Give the gift of whoa!",
+      "Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.",
+      "Shop Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "913937ec3ec4c06b45960251": {
+    "ad_id": "ad_07",
+    "media_hash": "913937ec3ec4c06b45960251",
+    "media_files": [
+      "media/target/airpods-max-product-still-1136690552479592.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A product still image showing two white wireless earbuds, likely Apple AirPods 4, on a plain white background. The left earbud faces forward showing its stem and bottom charging cutout. The right earbud is angled to show the inner speaker grille, black sensor window, top mesh grill, and the letter 'R' printed on the stem.",
+    "key_details": [
+      "Two white wireless earbuds",
+      "Left earbud shown from the stem front angle",
+      "Right earbud shown from an angled perspective with visible 'R' label",
+      "Plain white background",
+      "Black speaker grilles and sensors visible"
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "R"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "a464d6984e9c9fcc6fd1643a": {
+    "ad_id": "ad_08",
+    "media_hash": "a464d6984e9c9fcc6fd1643a",
+    "media_files": [
+      "media/target/apple-holiday-assortment-1332346628909092.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement featuring three smartphones in different colored cases at the top, and two dark green square panels below containing an iPad with a keyboard accessory and an AirTag.",
+    "key_details": [
+      "Three smartphones placed horizontally with different color cases (orange, black, yellow)",
+      "Two dark green squares positioned below the phones",
+      "Left green square shows an iPad with an attached white keyboard",
+      "Right green square shows a white and silver AirTag",
+      "Light beige background"
+    ],
+    "timestamps_or_frames": [
+      "Static image"
+    ],
+    "visible_text_or_offers": [
+      "Give the gift of whoa!",
+      "Explore Apple upgrades & add-ons for holiday gifting.",
+      "Save 5% with Target Circle Card.",
+      "See Target.com/CircleCard for details.",
+      "Shop Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "2d2dcad873ab31567e7740a2": {
+    "ad_id": "ad_10",
+    "media_hash": "2d2dcad873ab31567e7740a2",
+    "media_files": [
+      "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement for a Garmin smartwatch featuring a black Garmin fenix 8 smartwatch displayed over a yellow price tag against a blue background with holiday ornament decorations and faint outline patterns.",
+    "key_details": [
+      "Black Garmin fenix 8 smartwatch with digital display showing time 10:10, battery status, and health tracking metrics",
+      "Yellow price tag graphic placed behind the smartwatch",
+      "Blue background with subtle outlined holiday shapes and patterns",
+      "Two yellow spherical holiday ornaments hanging in the top right corner"
+    ],
+    "timestamps_or_frames": [
+      "Static image"
+    ],
+    "visible_text_or_offers": [
+      "Save $250",
+      "FÉNIX",
+      "10 10",
+      "AUG 38",
+      "GARMIN"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "68bc620bfae21c296eec6d79": {
+    "ad_id": "ad_11",
+    "media_hash": "68bc620bfae21c296eec6d79",
+    "media_files": [
+      "media/target/airpods-max-sound-waves-3648227128660176.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement featuring AirPods Max 2 headphones in nested arched sizes and multiple pastel colors against a plain white background, with the Apple logo and text above the product.",
+    "key_details": [
+      "Apple logo displayed above text",
+      "Nested AirPods Max 2 headphones arranged in an arc or wave formation",
+      "Multiple pastel colors including beige, orange, light purple, dark grey, and blue",
+      "Plain white background"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:05"
+    ],
+    "visible_text_or_offers": [
+      "AirPods Max 2",
+      "Listening. Remastered.",
+      "Shop AirPods Max 2 and save 5% with Target Circle Card.",
+      "Restrictions apply. See Target.com/CircleCard for details.",
+      "Available at Target",
+      "Shop Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "aaaa588ef780e41f3c9b3a88": {
+    "ad_id": "ad_145",
+    "media_hash": "aaaa588ef780e41f3c9b3a88",
+    "media_files": [
+      "media/target/apple-watch-series-12-1413050974101019.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement featuring two views of a brown Apple Watch Series 12 with a matching mesh band, displayed against a light gray background.",
+    "key_details": [
+      "Product: Apple Watch Series 12 in brown color with a metallic mesh band.",
+      "Foreground features two units: one showing the front screen displaying a heart rate of 62 bpm, and another showing the back case with glowing green sensor lights.",
+      "Headline text at the top reads 'The most accurate heart rate sensing in a wearable.'",
+      "A red 'New' badge is positioned above the headline.",
+      "Target Circle Card offer: Buy now & save 5%."
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "New",
+      "The most accurate heart rate sensing in a wearable.",
+      "62 bpm",
+      "WATCH SERIES 12",
+      "Apple Watch Series 12 requires iPhone 11 or later with iOS 27 or later.",
+      "Check holiday pickup availability for this Apple Watch before you order.",
+      "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+      "Shop Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "1be01c7ed6481551215938fc": {
+    "ad_id": "ad_18",
+    "media_hash": "1be01c7ed6481551215938fc",
+    "media_files": [
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A 6-second video showing a man working at a Cadbury Secret Santa Postal Service kiosk, holding up a sign that says Send a free gift secretly.",
+    "key_details": [
+      "A male postal worker stands inside a purple Cadbury Secret Santa Postal Service booth decorated with Christmas lights.",
+      "He pulls down a purple sign that covers the window, then lifts it up to reveal himself holding a purple sign.",
+      "The sign held by the man features white text."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01",
+      "00:01-00:04",
+      "00:04-00:05"
+    ],
+    "visible_text_or_offers": [
+      "Cadbury Secret Santa Postal Service",
+      "Send a free gift secretly",
+      "Cadbury Secret Santa",
+      "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 per IP mobile number. Visit www.cadbury.co.uk/terms and conditions for full T&Cs + privacy notice."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "ae014b32d578338d7c88b16c": {
+    "ad_id": "ad_19",
+    "media_hash": "ae014b32d578338d7c88b16c",
+    "media_files": [
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A postal worker opens a purple window revealing a Cadbury Secret Santa Postal Service booth and invites viewers to send a free gift secretly.",
+    "key_details": [
+      "A postal worker wearing a uniform stands inside a purple Cadbury Secret Santa Postal Service booth.",
+      "The worker opens a purple rolling shutter with the words 'Secret Santa'.",
+      "The worker holds up a sign that reads 'Send a free gift secretly'."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01",
+      "00:01-00:04",
+      "00:04-00:05"
+    ],
+    "visible_text_or_offers": [
+      "Cadbury Secret Santa Postal Service",
+      "Send a free gift secretly",
+      "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 bar p/ mobile number. Visit www.cadbury.co.uk for terms and conditions for full T&Cs / privacy notice."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "314c6e7a1a67ece51be8a48b": {
+    "ad_id": "ad_21",
+    "media_hash": "314c6e7a1a67ece51be8a48b",
+    "media_files": [
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A 6-second video advertisement for the Cadbury Secret Santa Postal Service featuring a man behind a purple postal service counter holding up a sign that says Send a free gift secretly.",
+    "key_details": [
+      "A purple postal service booth decorated with Christmas lights and Cadbury Secret Santa branding.",
+      "A man wearing a grey vest over a purple shirt standing inside the booth.",
+      "The man pulls up the service window blind at 00:00 to reveal himself.",
+      "The man holds a purple sign with white text.",
+      "The blind closes at 00:04 to display the Cadbury Secret Santa logo."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01",
+      "00:01-00:04",
+      "00:04-00:05"
+    ],
+    "visible_text_or_offers": [
+      "Cadbury Secret Santa Postal Service",
+      "Send a free gift secretly",
+      "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 per jp mobile number. Visit www.cadbury.co.uk/terms and conditions for full T&Cs + privacy notice."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "704ea7c1e774ba3d41934595": {
+    "ad_id": "ad_22",
+    "media_hash": "704ea7c1e774ba3d41934595",
+    "media_files": [
+      "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A 15-second commercial for Cadbury Secret Santa Postal Service featuring a man inside a purple postal service booth promoting a free secret gift offer.",
+    "key_details": [
+      "A man in a purple shirt and grey vest stands inside a Cadbury Secret Santa Postal Service booth decorated with Christmas lights and a small tree.",
+      "The man holds up purple signs with promotional text and waves goodbye at the end.",
+      "The Cadbury Secret Santa logo is prominently displayed on the booth."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01: A closed purple Cadbury Secret Santa Postal Service booth opens up.",
+      "00:01-00:06: A man appears holding a purple sign reading 'Send a free gift secretly'.",
+      "00:06-00:12: The man changes position and holds up a sign reading 'Look out for posters where you live', then waves.",
+      "00:12-00:14: The booth rolls down its shutter displaying the Cadbury Secret Santa logo."
+    ],
+    "visible_text_or_offers": [
+      "Cadbury Secret Santa Postal Service",
+      "Send a free gift secretly",
+      "Look out for posters where you live",
+      "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 per IP mobile number. Visit www.cadbury.co.uk for terms and conditions for full T&Cs / privacy notice."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "e138940d79b8ffd5baf637b6": {
+    "ad_id": "ad_99",
+    "media_hash": "e138940d79b8ffd5baf637b6",
+    "media_files": [
+      "media/puma/app-exclusive-drops-1080446293931056.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A woman wearing a black and white Puma tracksuit stands in a brightly lit studio with pinkish-purple ambient lighting, holding a smartphone in her hand and looking towards the camera. The Puma logo is visible in the upper right corner.",
+    "key_details": [
+      "A woman with braided hair",
+      "Wearing a black Puma jacket with white side stripes and a white inner t-shirt",
+      "Holding a dark-colored smartphone",
+      "Puma leaping cat logo in the top right corner",
+      "Studio setting with white surfaces and magenta or purple lighting"
+    ],
+    "timestamps_or_frames": [
+      "Frame 1"
+    ],
+    "visible_text_or_offers": [],
+    "language_observed": "en",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "a405025da764fc6ecf0c945c": {
+    "ad_id": "ad_98",
+    "media_hash": "a405025da764fc6ecf0c945c",
+    "media_files": [
+      "media/puma/app-exclusive-drops-1080446293931056.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A woman wearing a black and white PUMA track jacket leans against a white surface holding a smartphone, with the PUMA logo visible in the upper right corner under purple lighting.",
+    "key_details": [
+      "A person with braided hair and wearing a black track jacket with white stripes.",
+      "The person is holding a smartphone in their hand.",
+      "A white PUMA leaping cat logo is present in the upper right corner.",
+      "The background features purple and white studio lighting."
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "PUMA logo"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "5272951d1b13d4eb2c2e3dee": {
+    "ad_id": "ad_70",
+    "media_hash": "5272951d1b13d4eb2c2e3dee",
+    "media_files": [
+      "media/red-bull/festive-plans-2-4732549503647523.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "An animated cartoon showing a woman with reindeer antlers, a man with angel wings, and two dancing reindeer celebrating in a festive setting, followed by two Red Bull cans in a sleigh and the Red Bull logo.",
+    "key_details": [
+      "Animated illustration style",
+      "Woman wearing reindeer antlers holding Red Bull cans",
+      "Man wearing angel wings holding Red Bull cans",
+      "Two dancing reindeer wearing festive accessories",
+      "Red Bull Zero and Red Bull The Pink Edition Sugarfree cans in a sleigh",
+      "Red Bull branding and tagline"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:03",
+      "00:04-00:05"
+    ],
+    "visible_text_or_offers": [
+      "RED BULL ZERO",
+      "THE PINK EDITION SUGARFREE",
+      "Forest Fruits",
+      "Red Bull gives you wiiings."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "b3a849f3bc960d5103b38a2d": {
+    "ad_id": "ad_51",
+    "media_hash": "b3a849f3bc960d5103b38a2d",
+    "media_files": [
+      "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A holiday-themed advertisement for Calico Critters, featuring miniature animal figures playing in a furnished dollhouse, with snow falling, festive music, and a young girl interacting with the toys.",
+    "key_details": [
+      "Calico Critters dollhouse featured with red roof and multiple rooms",
+      "Flocked animal figures including rabbits, koalas, cats, and elephants",
+      "Miniature holiday decorations including a Christmas tree and wrapped presents",
+      "Young girl playing with the figures and toy house",
+      "Product packaging shown at the end"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:04",
+      "00:05-00:07",
+      "00:08-00:11",
+      "00:12-00:15",
+      "00:16-00:20",
+      "00:21-00:25",
+      "00:26-00:29"
+    ],
+    "visible_text_or_offers": [
+      "Calico Critters",
+      "Each set sold separately.",
+      "Batteries not included.",
+      "Dramatization used for advertising purpose.",
+      "Red Roof Country Home Gift Set - Secret Attic Playroom"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "0ac69b38c3d491d55114498c": {
+    "ad_id": "ad_67",
+    "media_hash": "0ac69b38c3d491d55114498c",
+    "media_files": [
+      "media/red-bull/festive-plans-1-1141689365129194.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "An animated cartoon illustration showing a man and woman dancing with two reindeer wearing festive accessories while holding Red Bull cans, followed by a product shot of Red Bull Zero and Red Bull The Pink Edition in a miniature sleigh with the text 'Red Bull gives you wiiings.'",
+    "key_details": [
+      "Animated illustration style",
+      "Characters and reindeer dancing together in a festive setting with string lights and musical notes",
+      "Characters holding Red Bull cans",
+      "Product placement of Red Bull Zero and Red Bull The Pink Edition Sugarfree Forest Fruits in a miniature sleigh",
+      "Slogan text 'Red Bull gives you wiiings.'"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:02",
+      "00:03-00:05"
+    ],
+    "visible_text_or_offers": [
+      "Red Bull ZERO",
+      "THE PINK EDITION SUGARFREE",
+      "Forest Fruits",
+      "ENERGY DRINK",
+      "Red Bull gives you wiiings."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "975074940fd80f2ce78f6dc9": {
+    "ad_id": "ad_69",
+    "media_hash": "975074940fd80f2ce78f6dc9",
+    "media_files": [
+      "media/red-bull/festive-plans-1-1141689365129194.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "An animated cartoon video featuring people and reindeers dancing happily with Red Bull cans, transitioning to a product shot of Red Bull Zero and Red Bull The Pink Edition cans in a sleigh.",
+    "key_details": [
+      "Animated illustration style",
+      "People and reindeers dancing festively",
+      "Red Bull Zero and Red Bull The Pink Edition forest fruits energy drink cans shown in a sleigh",
+      "Christmas lights and musical notes decorations"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:03",
+      "00:03-00:05"
+    ],
+    "visible_text_or_offers": [
+      "RED BULL ZERO",
+      "THE PINK EDITION SUGARFREE FOREST FRUITS ENERGY DRINK",
+      "Red Bull gives you wiiings."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "84efb08e89e147ccccf87a79": {
+    "ad_id": "ad_50",
+    "media_hash": "84efb08e89e147ccccf87a79",
+    "media_files": [
+      "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A commercial for Calico Critters Red Roof Cozy Cottage Starter House showcasing children playing with the toy set, accompanied by character voiceover and product demonstrations.",
+    "key_details": [
+      "Features Calico Critters Red Roof Cozy Cottage Starter House and animal figures like Freya the rabbit.",
+      "Shows children playing with the toy house, opening doors, placing figures inside, on furniture, in bed, and in the bathtub.",
+      "Includes packaging and product display shots at the end."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:02",
+      "00:02-00:04",
+      "00:04-00:06",
+      "00:06-00:09",
+      "00:09-00:11",
+      "00:11-00:15"
+    ],
+    "visible_text_or_offers": [
+      "Calico Critters",
+      "Actual product may differ in design and specifications",
+      "Red Roof Cozy Cottage Starter House"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "6a70edd762a9951f85325197": {
+    "ad_id": "ad_148",
+    "media_hash": "6a70edd762a9951f85325197",
+    "media_files": [
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A 6-second video ad featuring a man inside a purple Cadbury Secret Santa Postal Service booth, rolling up a blind to reveal himself and holding a purple sign that reads 'Send a free gift secretly'. The blind then rolls back down, displaying the Cadbury Secret Santa logo.",
+    "key_details": [
+      "A male postal worker in a purple uniform and grey vest stands inside a decorated purple post office booth.",
+      "The booth is adorned with fairy lights and features the Cadbury Secret Santa Postal Service branding at the top.",
+      "The man pulls up a purple roller blind and holds up a purple sign with white text.",
+      "Legal and promotional terms text is visible at the bottom of the screen throughout the video."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01",
+      "00:01-00:04",
+      "00:04-00:06"
+    ],
+    "visible_text_or_offers": [
+      "Cadbury Secret Santa Postal Service",
+      "Send a free gift secretly",
+      "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 per/d mobile number. Visit www.cadbury.co.uk/terms-and-conditions for full T&Cs + privacy notice."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "05f2c99709ddb06ca46ca429": {
+    "ad_id": "ad_147",
+    "media_hash": "05f2c99709ddb06ca46ca429",
+    "media_files": [
+      "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A purple themed Cadbury Secret Santa Postal Service booth features a postal worker holding a sign that says Send a free gift secretly, followed by a shutter closing with the Cadbury Secret Santa logo.",
+    "key_details": [
+      "A purple postal service booth decorated with festive lights",
+      "A male postal worker holding a purple sign with white text",
+      "A shutter rolling down with the Cadbury Secret Santa branding"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01",
+      "00:01-00:04",
+      "00:04-00:05"
+    ],
+    "visible_text_or_offers": [
+      "Cadbury Secret Santa Postal Service",
+      "Send a free gift secretly",
+      "UK 18+. Ends 20/12/2026. Daily redemption cap applies. Scan QR code. Max 1 per/p mobile number. Visit www.cadbury.co.uk/terms and conditions for full T&Cs / privacy notice."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "20eb70f65f03e90cdd631473": {
+    "ad_id": "ad_166",
+    "media_hash": "20eb70f65f03e90cdd631473",
+    "media_files": [
+      "media/red-bull/festive-plans-1-1141689365129194.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A colorful animated cartoon video depicting characters and reindeer dancing festively, holding Red Bull cans, followed by a product shot of Red Bull Zero and Red Bull The Pink Edition cans in a sleigh.",
+    "key_details": [
+      "Animated illustration style",
+      "Characters and reindeer dancing with Red Bull cans",
+      "Festive string lights and musical notes in the background",
+      "Close-up of a reindeer holding a Red Bull can",
+      "Product placement of Red Bull Zero and Red Bull The Pink Edition Forest Fruits in a small sleigh"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:02",
+      "00:03-00:05"
+    ],
+    "visible_text_or_offers": [
+      "Red Bull Zero",
+      "The Pink Edition Sugarfree Forest Fruits",
+      "Red Bull gives you wiiings."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "cda4486f29937f927f4cf8a3": {
+    "ad_id": "ad_68",
+    "media_hash": "cda4486f29937f927f4cf8a3",
+    "media_files": [
+      "media/red-bull/festive-plans-2-4732549503647523.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "An animated hand-drawn illustration featuring characters dancing with reindeer, followed by a product shot of Red Bull cans in a miniature sleigh with the text Red Bull gives you wiiings.",
+    "key_details": [
+      "Hand-drawn animation style with Christmas festive theme",
+      "People and reindeer dancing with Red Bull cans",
+      "Product cans shown include Red Bull Zero and The Pink Edition Sugarfree Forest Fruits"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:03",
+      "00:04-00:05"
+    ],
+    "visible_text_or_offers": [
+      "ZERO CALORIES",
+      "RED BULL ZERO",
+      "THE PINK EDITION SUGARFREE",
+      "Forest Fruits",
+      "ENERGY DRINK",
+      "Red Bull gives you wiiings."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "3c8bb8ae599823f894f08283": {
+    "ad_id": "ad_57",
+    "media_hash": "3c8bb8ae599823f894f08283",
+    "media_files": [
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A software product advertisement for Ramp displayed against a blurred green gradient background, showcasing a user interface dashboard for AI token spend analytics.",
+    "key_details": [
+      "Brand logo 'ramp' appears in the top left corner.",
+      "Main headline reads 'AI spend changed. Know why.'",
+      "Subheadline reads 'Trace changes by provider and model.'",
+      "UI window displays 'Insights' and 'AI token spend' with tabs for Overview, Briefing, API keys, and People.",
+      "A small floating popup shows 'Cursor' with '$1,090' and a loading bar.",
+      "Another floating box shows '2.46B' and 'Output tokens'.",
+      "Metrics boxes show Total spend '$106K' with a green '+32%' indicator and Price per million tokens '$9.51' with a green '-1.17%' indicator."
+    ],
+    "timestamps_or_frames": [
+      "Static image ad"
+    ],
+    "visible_text_or_offers": [
+      "ramp",
+      "AI spend changed. Know why.",
+      "Trace changes by provider and model.",
+      "Cursor",
+      "$1,090",
+      "Insights",
+      "AI token spend",
+      "Overview",
+      "Briefing",
+      "API keys",
+      "People",
+      "2.46B",
+      "Output tokens",
+      "Total spend",
+      "$106K",
+      "+32%",
+      "Price per million tokens",
+      "$9.51",
+      "-1.17%"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "40f9c078108eddd2ea6875dc": {
+    "ad_id": "ad_05",
+    "media_hash": "40f9c078108eddd2ea6875dc",
+    "media_files": [
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A woman stands next to a white chest of drawers that is tilting forward with all four drawers pulled out and loaded with items, gesturing with one hand raised and one resting on the top drawer.",
+    "key_details": [
+      "A woman wearing a red cardigan, floral top, and maroon pants stands next to a white chest of drawers.",
+      "The chest of drawers is unstable and tilting forward.",
+      "All four drawers are open, containing objects like a stuffed animal, clothes, and a framed picture.",
+      "A lamp, dried flowers, and a green glass object sit on top of the tilting dresser."
+    ],
+    "timestamps_or_frames": [
+      "frame_1"
+    ],
+    "visible_text_or_offers": [],
+    "language_observed": "none",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "00f07c3c49fdc88174a5cf43": {
+    "ad_id": "ad_212",
+    "media_hash": "00f07c3c49fdc88174a5cf43",
+    "media_files": [
+      "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A woman stands next to a tipping white dresser with open drawers, gesturing towards it in a warning manner.",
+    "key_details": [
+      "A middle-aged Black woman wearing a red cardigan, floral patterned blue top, and burgundy pants.",
+      "The woman is gesturing with one hand near the tipping white chest of drawers and pointing with her other hand.",
+      "The white dresser is leaning forward with all four drawers pulled out and filled with various items like a stuffed animal, a picture frame, a lamp, and textiles.",
+      "Plain grey studio background."
+    ],
+    "timestamps_or_frames": [
+      "carousel frame number 1"
+    ],
+    "visible_text_or_offers": [
+      "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+      "Learn More"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "1f9132bf99e78e93835a3547": {
+    "ad_id": "ad_48",
+    "media_hash": "1f9132bf99e78e93835a3547",
+    "media_files": [
+      "media/nvidia/ai-factory-roi-1124811817134233.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A narrow aisle inside a modern data center server room, featuring rows of dark server racks with golden-brown faceplates on the left and a white grated raised floor.",
+    "key_details": [
+      "Rows of server racks lined up in perspective",
+      "Golden-brown rectangular panels mounted on the lower sections of the racks",
+      "White grated or perforated raised flooring",
+      "Overhead fluorescent strip lighting running along the aisle ceiling",
+      "Glass double doors at the end of the aisle"
+    ],
+    "timestamps_or_frames": [
+      "Single static frame"
+    ],
+    "visible_text_or_offers": [],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "e75006860abbfc8320e3b474": {
+    "ad_id": "ad_04",
+    "media_hash": "e75006860abbfc8320e3b474",
+    "media_files": [
+      "media/ikea/wall-anchoring-dresser-1642332730796213.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A woman stands next to a white dresser with open drawers, gesturing towards it against a plain gray background.",
+    "key_details": [
+      "A woman wearing a red cardigan and patterned shirt stands to the right.",
+      "A white four-drawer dresser is tilted forward with all drawers pulled open.",
+      "Objects on top of the dresser include a lamp, a green glass vase, dried plants, a small picture frame, and a stuffed toy dog.",
+      "The dresser is visibly tipping forward, demonstrating an unanchored hazard."
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "a83294d87d979984646f4292": {
+    "ad_id": "ad_46",
+    "media_hash": "a83294d87d979984646f4292",
+    "media_files": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A woman with long reddish-brown braided hair and a black top stands in a server room, interacting with a specialized server rack that features the NVIDIA logo on the handles.",
+    "key_details": [
+      "A woman with long red-brown braided hair wearing a black long-sleeve top.",
+      "She is holding the handle of a textured server rack unit.",
+      "The NVIDIA logo is visible on the vertical handle of the server drawer.",
+      "Background consists of multiple rows of server racks.",
+      "The environment is a professional data center or server room."
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "NVIDIA"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "9898a75faf32df8ee0323071": {
+    "ad_id": "ad_49",
+    "media_hash": "9898a75faf32df8ee0323071",
+    "media_files": [
+      "media/nvidia/ai-factory-build-1713723466935127.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A Black woman with long braided reddish-brown hair is standing in a server room, interacting with a rack-mounted NVIDIA DGX system.",
+    "key_details": [
+      "A woman wearing a black top and a black headband is shown from the side/back angle.",
+      "She has long reddish-brown box braids and is wearing gold hoop earrings and green earbud tips.",
+      "Her hands are opening or adjusting a metallic-textured NVIDIA DGX server unit in a rack.",
+      "Background contains rows of server racks.",
+      "NVIDIA branding is vertically printed on the front bezel of the server units."
+    ],
+    "timestamps_or_frames": [
+      "Still image"
+    ],
+    "visible_text_or_offers": [
+      "NVIDIA"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "b739be2fa8b10105bf07b0db": {
+    "ad_id": "ad_01",
+    "media_hash": "b739be2fa8b10105bf07b0db",
+    "media_files": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An older woman stands in the foreground with her arms crossed, holding a power drill, while a young child sits on the floor playing with colorful wooden blocks in the background near a white dresser.",
+    "key_details": [
+      "An older woman with short dark hair wearing a red cardigan, a floral patterned shirt, and dark pants",
+      "The woman is holding a black power drill against her chest with arms crossed",
+      "A young child with curly hair is seated on the floor playing with blocks",
+      "A white four-drawer dresser with a lit lamp on top is positioned in the background",
+      "The background is a neutral gray studio setting"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:05"
+    ],
+    "visible_text_or_offers": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "3586d9c198f258761a1a0bae": {
+    "ad_id": "ad_143",
+    "media_hash": "3586d9c198f258761a1a0bae",
+    "media_files": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An older woman stands in the foreground with her arms crossed, holding a power drill, while a young child sits on the floor playing with colorful wooden blocks in the background next to a white dresser with a lamp.",
+    "key_details": [
+      "An older woman with short hair wearing a red cardigan, floral patterned top, and dark pants.",
+      "She is holding a black and orange power drill against her chest with arms crossed.",
+      "A small child with curly hair is seated on the floor playing with building blocks.",
+      "A white chest of drawers and a lit lamp are visible in the background.",
+      "The overall background is a neutral grey studio setting."
+    ],
+    "timestamps_or_frames": [
+      "Frame 1"
+    ],
+    "visible_text_or_offers": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "b4644ddfec54ec508fb0b06b": {
+    "ad_id": "ad_213",
+    "media_hash": "b4644ddfec54ec508fb0b06b",
+    "media_files": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An older woman stands in the foreground with her arms crossed, holding a power drill, while a young child plays with wooden blocks in the background next to a white dresser with a small lamp on top.",
+    "key_details": [
+      "Older woman wearing a red cardigan, patterned blue top, and maroon pants",
+      "Woman is holding a black and orange power drill against her chest",
+      "Young child sitting on the floor playing with colorful wooden building blocks",
+      "White dresser with drawers and a small white lamp visible in the background",
+      "Plain grey studio background"
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "Anchoring furniture keeps homes safer",
+      "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+      "Learn More"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "9cdd8c20fb6d882efd6022ce": {
+    "ad_id": "ad_02",
+    "media_hash": "9cdd8c20fb6d882efd6022ce",
+    "media_files": [
+      "media/ikea/free-kit-family-context-1336231831609815.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An older woman stands in the foreground with her arms crossed, holding a power drill, while a young child plays with wooden blocks on the floor behind her. A white dresser and a small lamp are visible in the background against a grey wall.",
+    "key_details": [
+      "An adult woman with grey-streaked hair wearing a red cardigan and patterned blue top",
+      "The woman is holding a black power drill with her arms crossed",
+      "A young child in a striped shirt and blue jeans is playing with colorful wooden blocks on the floor",
+      "A white four-drawer chest of drawers and a glowing lamp are positioned in the mid-ground",
+      "Grey studio background floor and wall"
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "3c441bd4c6e0c9c7367f205f": {
+    "ad_id": "ad_161",
+    "media_hash": "3c441bd4c6e0c9c7367f205f",
+    "media_files": [
+      "media/ramp/ai-cost-ownership-2699190287187759.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A promotional image for Ramp featuring text about AI costs and ownership over a blurry green background, along with UI card graphics displaying financial data such as weekly spend and token consumption.",
+    "key_details": [
+      "Brand logo 'ramp' with a curved line icon in the top left corner",
+      "Blurry dark green gradient background",
+      "Main UI card showing '$884K spent this week' and a breakdown for 'Claude Opus 4.6' with '$598,400' and a blue progress bar",
+      "Smaller UI card in the top right showing 'AI', 'Opus 4.6', and 'Highest spend'",
+      "Smaller UI card at the bottom showing '984M' and 'Total tokens consumed'"
+    ],
+    "timestamps_or_frames": [
+      "Static image ad"
+    ],
+    "visible_text_or_offers": [
+      "ramp",
+      "AI costs.",
+      "Clearer ownership.",
+      "See spend by team, project or key where available.",
+      "$884K spent this week",
+      "Claude Opus 4.6",
+      "$598,400",
+      "Opus 4.6",
+      "Highest spend",
+      "984M",
+      "Total tokens consumed"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "fbed744f04daa0389c4f869d": {
+    "ad_id": "ad_55",
+    "media_hash": "fbed744f04daa0389c4f869d",
+    "media_files": [
+      "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A software screenshot graphic by Ramp showing an 'AI token spend' dashboard with metrics like total spend ($106K), price per million tokens ($9.51), and output tokens (2.46B), overlaid on a blurred green and brown gradient background.",
+    "key_details": [
+      "Brand logo 'ramp' with a swoosh symbol is in the top left.",
+      "Main headline reads 'AI spend changed. Know why.'",
+      "Sub-headline reads 'Trace changes by provider and model.'",
+      "The UI card displays 'Insights', 'AI token spend', and tabs like 'Overview', 'Briefing', 'API keys', 'People'.",
+      "A floating UI card shows 'Cursor' with '$1,090' and a progress bar.",
+      "A floating metric box shows '2.46B' and 'Output tokens'."
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "ramp",
+      "AI spend changed. Know why.",
+      "Trace changes by provider and model.",
+      "Insights",
+      "AI token spend",
+      "Overview",
+      "Briefing",
+      "API keys",
+      "People",
+      "Total spend",
+      "$106K",
+      "Price per million tokens",
+      "$9.51",
+      "Cursor",
+      "$1,090",
+      "2.46B",
+      "Output tokens"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "8c3e635a8f4913cc4c553314": {
+    "ad_id": "ad_72",
+    "media_hash": "8c3e635a8f4913cc4c553314",
+    "media_files": [
+      "media/amul/parbhani-parlour-1705825387657865.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement for an Amul Parlour featuring a storefront with two workers in red shirts inside, surrounded by blue sky graphics, clouds, the Amul girl mascot, and location details at the bottom.",
+    "key_details": [
+      "Red and white Amul store front with striped awning",
+      "Two male workers wearing red shirts and caps inside the store",
+      "Amul girl mascot holding treats on top of the storefront roof",
+      "Shelves and a refrigerator stocked with Amul products visible inside",
+      "Blue background with white cloud graphics at the top",
+      "Red location pin icon above the address text",
+      "Red polka dot pattern across the bottom edge"
+    ],
+    "timestamps_or_frames": [
+      "Single static image"
+    ],
+    "visible_text_or_offers": [
+      "ALL OF AMUL. ALL IN ONE PLACE.",
+      "Amul",
+      "Amul Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "42fbb547218f7a28598c1966": {
+    "ad_id": "ad_03",
+    "media_hash": "42fbb547218f7a28598c1966",
+    "media_files": [
+      "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A woman stands beside a white chest of drawers that is tilting forward due to open drawers loaded with items, while pointing to indicate a safety warning. Text overlay appears at the top.",
+    "key_details": [
+      "A woman wearing a red cardigan, patterned blue top, and maroon pants stands next to a white chest of drawers.",
+      "All four drawers of the white dresser are pulled open and filled with items such as clothes, a stuffed toy, a lamp, a picture frame, and decorative objects.",
+      "The dresser is tipping forward, demonstrating a safety hazard.",
+      "The woman is gesturing with her hand and finger raised to caution the viewer."
+    ],
+    "timestamps_or_frames": [
+      "Frame 1"
+    ],
+    "visible_text_or_offers": [
+      "Anchoring furniture keeps homes safer"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "be05d1205952f9f54fa470f3": {
+    "ad_id": "ad_74",
+    "media_hash": "be05d1205952f9f54fa470f3",
+    "media_files": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement showcasing an Amul ice cream parlour storefront with orange seating chairs, blue branding, and promotional text against a blue and light blue background.",
+    "key_details": [
+      "Storefront features Amul branding in English and Hindi",
+      "Orange-yellow single-seater chairs and small tables visible inside the glass storefront",
+      "Blue banner background with white promotional text",
+      "Circular pink and purple graphic badges containing ice cream vector icons"
+    ],
+    "timestamps_or_frames": [
+      "Static single-frame advertisement"
+    ],
+    "visible_text_or_offers": [
+      "Amul",
+      "Real Milk. Real Ice Cream.",
+      "अमूल",
+      "Ice-cream Parlour",
+      "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+      "A feast for all ice cream lovers at Panchvati, Nashik Scoop up your joys. Amul Scooping Parlour makes it's way to your next door."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "242ba74ecb5175b29aa6d7a6": {
+    "ad_id": "ad_73",
+    "media_hash": "242ba74ecb5175b29aa6d7a6",
+    "media_files": [
+      "media/amul/parbhani-parlour-1705825387657865.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement featuring a red Amul parlour storefront against a blue sky background, with Amul branding, two store workers inside, the Amul girl mascot, a location pin icon, and address details at the bottom.",
+    "key_details": [
+      "Red Amul storefront with red and white striped awnings",
+      "Two workers wearing red shirts inside the store",
+      "Amul girl cartoon mascot on the top right of the storefront",
+      "Blue sky background with stylized white clouds",
+      "Red location pin icon above the address text",
+      "Red polka dot pattern along the bottom border"
+    ],
+    "timestamps_or_frames": [
+      "Single static image frame"
+    ],
+    "visible_text_or_offers": [
+      "ALL OF AMUL. ALL IN ONE PLACE.",
+      "Amul",
+      "Amul Milk",
+      "AMUL PARLOUR NOW OPEN AT",
+      "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "2674c19137cb77b734c38a33": {
+    "ad_id": "ad_131",
+    "media_hash": "2674c19137cb77b734c38a33",
+    "media_files": [
+      "media/linkedin/designed-to-work-1117316390974202.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A man wearing a red sweater and dark pants is lounging backwards in a curved green modern armchair, holding a laptop on his lap with his feet propped up. Large white text overlays the image.",
+    "key_details": [
+      "Man wearing red sweater and dark trousers",
+      "Curved green textured armchair",
+      "Man holding an open dark laptop",
+      "Office or modern room setting with wooden flooring",
+      "LinkedIn logo at the bottom left"
+    ],
+    "timestamps_or_frames": [
+      "Static image ad"
+    ],
+    "visible_text_or_offers": [
+      "Cut the bull$pend.",
+      "LinkedIn"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "cb40b2fb0f28ba36111c7769": {
+    "ad_id": "ad_64",
+    "media_hash": "cb40b2fb0f28ba36111c7769",
+    "media_files": [
+      "media/draftkings/football-season-app-1321092556798997.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement for DraftKings showing a football field background, a smartphone displaying a winning fantasy football lineup, and promotional text stating a player won $50,000 with a $3 lineup.",
+    "key_details": [
+      "DraftKings logo and NFL logo at the top left.",
+      "A smartphone screenshot on the right showing a fantasy lineup with player names, positions, salaries, and fantasy points totaling 243.64.",
+      "A circular badge with text reading WINNING LINEUP!",
+      "Dark themed football field background with yard line markings.",
+      "Legal and helpline disclaimers at the bottom."
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "DRAFT KINGS",
+      "Official Daily Fantasy Partner of the NFL",
+      "THIS PLAYER WON $50,000 WITH ONE $3 LINEUP",
+      "Could your lineup be next? Play for BIG weekly prizes.",
+      "Winning lineup for NFL Play-Action contest",
+      "NFL $700K Play-Action Contest",
+      "WINNING $50,000",
+      "PLAYER",
+      "FPTS",
+      "FANTASY POINTS 243.64",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY)."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "9485d375888b653e4e5049bc": {
+    "ad_id": "ad_66",
+    "media_hash": "9485d375888b653e4e5049bc",
+    "media_files": [
+      "media/draftkings/battle-royale-app-1697032385453118.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An ad featuring a dark, textured background with metallic scale patterns, an orange banner reading 'INTRODUCING', the words 'BATTLE ROYALE' in large bold white and black typography with an orange crown icon, and legal disclaimer text along with DraftKings and NFL logos at the bottom.",
+    "key_details": [
+      "Dark scale-patterned background texture",
+      "Orange horizontal banner at the top with black text",
+      "Large stacked white and black text reading 'BATTLE ROYALE'",
+      "Orange crown icon above the letter B",
+      "DraftKings logo and NFL logo in the lower right",
+      "Gambling problem and terms disclaimer text in the lower left"
+    ],
+    "timestamps_or_frames": [
+      "Full-frame static image"
+    ],
+    "visible_text_or_offers": [
+      "INTRODUCING",
+      "BATTLE ROYALE",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+      "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+      "DRAFT KINGS",
+      "NFL",
+      "Official Daily Fantasy Partner of the NFL"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "91348da4f059071636de3bcc": {
+    "ad_id": "ad_184",
+    "media_hash": "91348da4f059071636de3bcc",
+    "media_files": [
+      "media/linkedin/designed-to-work-1117316390974202.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A man is lounging in an unusual, curvy green armchair with his legs propped up, using a laptop in an office setting. Bold white text is overlaid on the left side, including the LinkedIn logo.",
+    "key_details": [
+      "Man wearing a red sweater over a blue shirt, dark trousers, and shoes",
+      "Resting feet on the upper armrest of a large, olive-green textured lounge chair",
+      "Holding and looking at a dark laptop resting on his lap",
+      "Office background with wooden flooring and light-colored walls"
+    ],
+    "timestamps_or_frames": [
+      "Full image frame"
+    ],
+    "visible_text_or_offers": [
+      "Cut the bull$pend.",
+      "LinkedIn"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "6770096933676ba2e7b2b980": {
+    "ad_id": "ad_102",
+    "media_hash": "6770096933676ba2e7b2b980",
+    "media_files": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement featuring a CHAGEE cup of tiramisu Da Hong Pao milk tea with a cocoa dusting cap, displayed in a Polaroid-style photo frame with handwritten-style annotations describing the drink components.",
+    "key_details": [
+      "CHAGEE logo at the top with a red circle and white icon",
+      "A main Polaroid frame showing a tall beige cup labeled CHAGEE filled with milk tea and a dark brown cocoa powder dusting cap",
+      "A smaller overlapping Polaroid frame showing a close-up swirl of Da Hong Pao tea",
+      "Handwritten-style notes pointing to parts of the drink: layered, creamy, indulgent; silky cap & cocoa dusting; tiramisu base; Da Hong Pao tea",
+      "Main product title text at the bottom: tea'ramisu Da Hong Pao Milk tea with Cap"
+    ],
+    "timestamps_or_frames": [
+      "Static image ad"
+    ],
+    "visible_text_or_offers": [
+      "CHAGEE",
+      "layered, creamy, indulgent",
+      "silky cap & cocoa dusting",
+      "tiramisu Base",
+      "Da Hong Pao tea",
+      "tea'ramisu Da Hong Pao Milk tea with Cap"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "62bfafe13743adade58dc616": {
+    "ad_id": "ad_188",
+    "media_hash": "62bfafe13743adade58dc616",
+    "media_files": [
+      "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement showcasing an Amul ice cream parlour storefront with interior seating, overlaid with blue and white promotional text and location details.",
+    "key_details": [
+      "Amul brand logo at the top left and store signage",
+      "Storefront features large glass windows displaying orange round chairs, small tables, and interior wall graphics",
+      "Background color is light blue at the top and deep blue at the bottom",
+      "Circular icons containing ice cream graphics are placed around the image",
+      "Vegetarian green dot symbol in the top right corner"
+    ],
+    "timestamps_or_frames": [
+      "Single image advertisement"
+    ],
+    "visible_text_or_offers": [
+      "Amul",
+      "Real Milk. Real Ice Cream.",
+      "अमूल",
+      "Ice-cream Parlour",
+      "The Taste of India",
+      "Real Milk Real Ice-cream",
+      "YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.",
+      "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136"
+    ],
+    "language_observed": "English, Hindi",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "129ccfffdffd10c856b1cb04": {
+    "ad_id": "ad_165",
+    "media_hash": "129ccfffdffd10c856b1cb04",
+    "media_files": [
+      "media/draftkings/battle-royale-app-1697032385453118.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A vertical promotional image with a dark, textured scale-like background. An orange banner at the top reads 'INTRODUCING', and the central graphic features the words 'BATTLE ROYALE' in white bold text with an orange crown icon. The DraftKings logo and NFL partner logo appear at the bottom right alongside gambling problem helpline text and terms.",
+    "key_details": [
+      "Dark scale-like textured background",
+      "Orange horizontal banner at the top",
+      "Central white text 'BATTLE ROYALE' with an orange crown",
+      "DraftKings and NFL official partner logos at the bottom right",
+      "Fine print disclosure and gambling problem hotline numbers at the bottom left"
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "INTRODUCING",
+      "BATTLE ROYALE",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+      "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+      "DRAFT KINGS",
+      "NFL",
+      "Official Daily Fantasy Partner of the NFL"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "8eebbdb5566476d895a99893": {
+    "ad_id": "ad_101",
+    "media_hash": "8eebbdb5566476d895a99893",
+    "media_files": [
+      "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A promotional poster for CHAGEE featuring two variations of tea'ramisu Matcha Latte inside a polaroid-style frame, with descriptive labels pointing to ingredients.",
+    "key_details": [
+      "CHAGEE logo at the top center",
+      "Polaroid-style frame containing two plastic cups of iced green tea beverages with gradient layers",
+      "Handwritten-style annotations pointing out 'tiramisu base', 'Matcha tea base', and 'silky cap'",
+      "Numbered items 1 and 2 representing two different drink versions"
+    ],
+    "timestamps_or_frames": [
+      "Image frame 1"
+    ],
+    "visible_text_or_offers": [
+      "CHAGEE",
+      "1 tea'ramisu Matcha Latte (earthy, creamy, smooth)",
+      "2 tea'ramisu Matcha Latte with Cap (layered, creamy, indulgent)",
+      "tiramisu base",
+      "Matcha tea base",
+      "silky cap"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "3a3c689db9773d4daae64e7b": {
+    "ad_id": "ad_65",
+    "media_hash": "3a3c689db9773d4daae64e7b",
+    "media_files": [
+      "media/draftkings/football-season-app-1321092556798997.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "DraftKings advertisement featuring a football field background, promotional text about winning $50,000 with a $3 lineup, and a smartphone UI showing a winning fantasy lineup.",
+    "key_details": [
+      "DraftKings and NFL official partner logos located at the top left.",
+      "Smartphone interface on the right side displaying a winning lineup with player names, positions, salaries, and fantasy points.",
+      "A round orange badge that reads WINNING LINEUP!",
+      "Dark football field background with yard line markings.",
+      "Small disclaimer text regarding gambling problem helplines and terms at the bottom."
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "DRAFT KINGS",
+      "NFL",
+      "Official Daily Fantasy Partner of the NFL",
+      "THIS PLAYER WON $50,000 WITH ONE $3 LINEUP",
+      "Could your lineup be next? Play for BIG weekly prizes.",
+      "Winning lineup for NFL Play-Action contest",
+      "WINNING LINEUP!",
+      "NFL $700K Play-Action Contest",
+      "RANK 1",
+      "WINNING $50,000",
+      "PLAYER",
+      "FPTS",
+      "J. Winston",
+      "A. Jones Sr.",
+      "D. Swift",
+      "C. Watson",
+      "M. Nabers",
+      "M. Golden",
+      "FANTASY POINTS 243.64",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY).",
+      "18+ in most eligible states, but age varies by jurisdiction.",
+      "See terms at draftkings.com."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "29dcff4b716ef407809c78f0": {
+    "ad_id": "ad_132",
+    "media_hash": "29dcff4b716ef407809c78f0",
+    "media_files": [
+      "media/linkedin/views-without-conversions-1132163459198338.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An indoor office scene featuring a woman in a rusty orange top looking up thoughtfully as white smoke rises from a coffee setup on a metallic table in front of her. Large white text and the LinkedIn logo are overlaid on the image.",
+    "key_details": [
+      "A woman with blonde-brown hair wearing a rusty orange top and layered necklaces",
+      "She is holding a white coffee mug in her left hand",
+      "On the counter, there is a round wooden tray with coffee beans and a glass flask emitting white smoke",
+      "An office interior with glass walls and other people working in the blurred background",
+      "White promotional text overlaid on the left side: 'Cut the bull$pend.'",
+      "The LinkedIn logo is visible below the text"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:05"
+    ],
+    "visible_text_or_offers": [
+      "Cut the bull$pend.",
+      "LinkedIn"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "fc0faf86db6c10a3b673709b": {
+    "ad_id": "ad_164",
+    "media_hash": "fc0faf86db6c10a3b673709b",
+    "media_files": [
+      "media/draftkings/battle-royale-app-1697032385453118.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An ad featuring a black background with a scale texture pattern at the top and bottom, an orange banner with the text INTRODUCING, and the bold white text BATTLE ROYALE with an orange crown logo and orange corner accents. The bottom includes legal gambling disclaimer text and the DraftKings and NFL logos.",
+    "key_details": [
+      "Orange horizontal banner with black text",
+      "Large white stylized typography reading BATTLE ROYALE",
+      "Orange crown above the word BATTLE",
+      "DraftKings and NFL official partner logos at the bottom right",
+      "Gambling problem helpline text at the bottom left"
+    ],
+    "timestamps_or_frames": [
+      "Static image"
+    ],
+    "visible_text_or_offers": [
+      "INTRODUCING",
+      "BATTLE ROYALE",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+      "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+      "DRAFT KINGS",
+      "NFL",
+      "Official Daily Fantasy Partner of the NFL"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "1f34b9af44e24b9d3eee818f": {
+    "ad_id": "ad_63",
+    "media_hash": "1f34b9af44e24b9d3eee818f",
+    "media_files": [
+      "media/draftkings/battle-royale-app-1697032385453118.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A vertical promotional graphic featuring a dark textured background with dark overlapping circular shapes resembling scales or chainmail. At the top, an orange horizontal banner contains black uppercase text reading INTRODUCING. In the center, the words BATTLE ROYALE appear in large white italicized bold letters with a black outline, accompanied by an orange crown graphic above the word BATTLE and orange corner brackets framing the text block. At the bottom left, small legal and responsible gambling text is present. At the bottom right, the DraftKings logo with a green and orange crown and white text is displayed alongside the NFL shield logo.",
+    "key_details": [
+      "Dark textured background with scale or chainmail pattern",
+      "Orange horizontal banner with black text",
+      "Central white italicized bold text reading BATTLE ROYALE",
+      "Orange crown icon positioned above the word BATTLE",
+      "DraftKings logo and NFL shield logo at the bottom right",
+      "Responsible gambling text and terms at the bottom left"
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "INTRODUCING",
+      "BATTLE ROYALE",
+      "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 877-8-HOPENY/text HOPENY (467369) (NY). Help is available for problem gambling. Call (888) 789-7777 or visit ccpg.org (CT).",
+      "18+ in most eligible states, but age varies by jurisdiction. Eligibility restrictions apply. Void where prohibited. See terms at draftkings.com.",
+      "DRAFT KINGS",
+      "NFL",
+      "Official Daily Fantasy Partner of the NFL",
+      "Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the format.",
+      "Install Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "2632d7cd621a863a00657697": {
+    "ad_id": "ad_42",
+    "media_hash": "2632d7cd621a863a00657697",
+    "media_files": [
+      "media/samsung/fold8-quick-share-2640137879781161.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A Samsung commercial featuring people talking about switching phones and showcasing the Quick Share feature on a Galaxy Z Fold smartphone.",
+    "key_details": [
+      "A woman with long curly hair is sitting on a blue sofa holding a phone.",
+      "A man in a green shirt is talking to her.",
+      "A woman sitting at a table looks serious while talking.",
+      "The man takes off his shirt in a humorous transition.",
+      "Hands demonstrate the Quick Share interface on an unfolded Samsung Galaxy Z Fold smartphone.",
+      "Two Samsung Galaxy Z Fold phones are displayed on a wooden table at the end of the video."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:02",
+      "00:02-00:04",
+      "00:04-00:07",
+      "00:08-00:10",
+      "00:10-00:12",
+      "00:13-00:14"
+    ],
+    "visible_text_or_offers": [
+      "SAMSUNG presents switchers",
+      "Quick Share",
+      "The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share",
+      "SAMSUNG"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "d804ad98904d3339322c2b9d": {
+    "ad_id": "ad_41",
+    "media_hash": "d804ad98904d3339322c2b9d",
+    "media_files": [
+      "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A therapist sits in a room with two men talking about switching phones, leading to a product reveal of the Samsung Galaxy Z Fold8 with RCS Messaging.",
+    "key_details": [
+      "A woman playing a therapist counseling two men on a blue couch",
+      "Men discussing green bubble versus other phone chat features",
+      "Product showcase of Samsung Galaxy Z Fold8 Ultra and Fold8 in black and white",
+      "Samsung branding shown at beginning and end"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01",
+      "00:01-00:03",
+      "00:03-00:05",
+      "00:05-00:10",
+      "00:10-00:11",
+      "00:11-00:13",
+      "00:13-00:14"
+    ],
+    "visible_text_or_offers": [
+      "SAMSUNG presents",
+      "Switchers",
+      "Availability of RCS and features may vary by device model, region and carrier...",
+      "The all-new Galaxy Z Fold8 Ultra | Fold8 with RCS Messaging",
+      "Upgrade to a better phone, keep the group chats",
+      "SAMSUNG"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "b777608a57c9b378f950f060": {
+    "ad_id": "ad_28",
+    "media_hash": "b777608a57c9b378f950f060",
+    "media_files": [
+      "media/att/bring-your-phone-still-1448495016928983.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An AT&T promotional image with a solid blue background displaying offer text and four hands holding colorful smartphones.",
+    "key_details": [
+      "Solid bright blue background",
+      "AT&T logo at the top center",
+      "Four different colored smartphones being held up by four separate hands",
+      "Smartphones shown are bright yellow, white, orange, and light green"
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "AT&T",
+      "Learn how to get AT&T unlimited starting at $25/mo per line for 4 lines",
+      "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "977053399610cc2c75988d94": {
+    "ad_id": "ad_134",
+    "media_hash": "977053399610cc2c75988d94",
+    "media_files": [
+      "media/linkedin/views-without-conversions-1132163459198338.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A woman in an office setting stands behind a counter with a smoking glass beaker and coffee beans, waving smoke away while looking upward with a confused or skeptical expression.",
+    "key_details": [
+      "A woman with blonde-brown hair wearing a rust-red top and layered gold necklaces",
+      "Holding a white coffee mug in her left hand",
+      "Waving her right hand over a steaming glass beaker on a wooden tray with coffee beans",
+      "Office interior background with glass walls and other people working at tables"
+    ],
+    "timestamps_or_frames": [
+      "00:00"
+    ],
+    "visible_text_or_offers": [
+      "Cut the bull$pend.",
+      "Linked in"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "0c60f8628d988b5485654b07": {
+    "ad_id": "ad_133",
+    "media_hash": "0c60f8628d988b5485654b07",
+    "media_files": [
+      "media/linkedin/designed-to-work-1117316390974202.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A man wearing an orange sweater, blue trousers, and dark shoes sits reclining deeply inside an abstract, curved light-green armchair in an office setting. He holds a laptop resting on his lap with his feet elevated up against the upper arm of the chair. White text and the LinkedIn logo are overlaid on the image.",
+    "key_details": [
+      "Man wearing an orange sweater, collared shirt, and dark trousers",
+      "Reclining inside an unconventional, soft curved light-green armchair",
+      "Holding a laptop on his lap",
+      "Feet propped up against the upper section of the chair",
+      "Office interior background with wooden flooring"
+    ],
+    "timestamps_or_frames": [
+      "Static image ad frame"
+    ],
+    "visible_text_or_offers": [
+      "Cut the bull$pend.",
+      "LinkedIn"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "a0d3bdc2228d3d5786da5934": {
+    "ad_id": "ad_206",
+    "media_hash": "a0d3bdc2228d3d5786da5934",
+    "media_files": [
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A man wearing a green sweater sits at a table and talks to another man wearing a dark sweater who works on a laptop computer, discussing how agents can use computers and handle tasks.",
+    "key_details": [
+      "A man in a green sweater is seated at a wooden table.",
+      "A man in a dark sweater is seated at a wooden table in front of a laptop computer.",
+      "The men are in an office setting with wall art and drawings in the background.",
+      "The video ends with an animated black cube logo and the word CURSOR."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:02",
+      "00:03-00:24",
+      "00:25-00:27"
+    ],
+    "visible_text_or_offers": [
+      "CURSOR"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "7d697aee08082af7f9ee12a0": {
+    "ad_id": "ad_185",
+    "media_hash": "7d697aee08082af7f9ee12a0",
+    "media_files": [
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A video of a person discussing how agents can now use a computer to run tasks, fire off tasks across different models, and review demos instead of diffs.",
+    "key_details": [
+      "A man in a green sweater at a desk, followed by a man in a dark blue sweater talking and gesturing towards a laptop.",
+      "The video ends with a white screen displaying a black cube logo and the brand name 'CURSOR'."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:02",
+      "00:02-00:24",
+      "00:25-00:27"
+    ],
+    "visible_text_or_offers": [
+      "CURSOR"
+    ],
+    "language_observed": "en",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "9782b8ed317242ca23d2f245": {
+    "ad_id": "ad_186",
+    "media_hash": "9782b8ed317242ca23d2f245",
+    "media_files": [
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A man in a dark sweater talks about how agents can use computers, and how you can fire tasks off in smaller chunks across different models and review demos instead of diffs.",
+    "key_details": [
+      "A man in a dark green sweater seated at a wooden table in an office setting.",
+      "A second man in a dark blue sweater sitting in front of a laptop computer and talking to the camera."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:02",
+      "00:03-00:24",
+      "00:25-00:27"
+    ],
+    "visible_text_or_offers": [
+      "CURSOR"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "f5089124a921a451f825f900": {
+    "ad_id": "ad_218",
+    "media_hash": "f5089124a921a451f825f900",
+    "media_files": [
+      "media/nike/air-monarch-work-3422506447952881.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A studio product shot of a single all-black Nike sneaker shown in profile against a plain white background.",
+    "key_details": [
+      "Brand: Nike",
+      "Product model: Nike Air Monarch IV",
+      "Color: All black",
+      "Background: Plain white",
+      "View: Outer lateral side profile"
+    ],
+    "timestamps_or_frames": [
+      "00:00"
+    ],
+    "visible_text_or_offers": [
+      "See available sizes for the Nike Air Monarch IV before ordering.",
+      "Shop Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "4e082c5526337db5f6d72114": {
+    "ad_id": "ad_93",
+    "media_hash": "4e082c5526337db5f6d72114",
+    "media_files": [
+      "media/nike/air-monarch-work-3422506447952881.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A studio product shot of a black Nike Air Monarch IV sneaker viewed from the lateral side against a plain white background.",
+    "key_details": [
+      "All-black leather upper construction",
+      "Thick black midsole with textured detailing",
+      "Black Nike swoosh logo on the side panel",
+      "Pull tab on the heel collar",
+      "Perforations on the toe box and side panels",
+      "White branding text visible on the tongue label"
+    ],
+    "timestamps_or_frames": [
+      "Frame 1"
+    ],
+    "visible_text_or_offers": [
+      "Get the gear not afraid to put in the work. Nike Air Monarch IV",
+      "See available sizes"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "161663a4cdedfde36518f451": {
+    "ad_id": "ad_173",
+    "media_hash": "161663a4cdedfde36518f451",
+    "media_files": [
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A product image of a white and navy blue Nike Air Monarch IV sneaker shown from the side against a white background.",
+    "key_details": [
+      "White leather upper with perforations on the toe box",
+      "Navy blue Nike Swoosh logo on the side",
+      "Thick white midsole with navy blue outsole",
+      "The word 'AIR' printed in white inside a navy accent box on the heel portion of the midsole",
+      "White laces and navy inner lining"
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "AIR"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "c295b905c4d5fe2dc4668fac": {
+    "ad_id": "ad_122",
+    "media_hash": "c295b905c4d5fe2dc4668fac",
+    "media_files": [
+      "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A reviewer holds up an open-ear clip-on earbud close to the camera while holding a smiling expression, with visible text overlaying the lower middle portion of the frame.",
+    "key_details": [
+      "A person holding an earbud close to the camera lens",
+      "The person's face is slightly out of focus in the background",
+      "The person wears a dark t-shirt with large white lettering"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01"
+    ],
+    "visible_text_or_offers": [
+      "The Anker"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "0772393021409f42046ad659": {
+    "ad_id": "ad_94",
+    "media_hash": "0772393021409f42046ad659",
+    "media_files": [
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A studio product shot of a white and navy Nike Air Monarch sneaker viewed from the lateral side against a plain white background.",
+    "key_details": [
+      "White leather upper with dark navy accents",
+      "Navy Nike swoosh logo on the side",
+      "Thick white midsole with the word AIR printed in a navy window near the heel",
+      "Dark navy outsole and toe guard",
+      "Perforation details on the toe box",
+      "Soft white background with a subtle drop shadow underneath the shoe"
+    ],
+    "timestamps_or_frames": [
+      "Frame 1"
+    ],
+    "visible_text_or_offers": [
+      "AIR",
+      "Get the gear that goes hard on and off the field.",
+      "Nike Air Monarch IV",
+      "Shop Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "e025de73e12f95856599ce3e": {
+    "ad_id": "ad_92",
+    "media_hash": "e025de73e12f95856599ce3e",
+    "media_files": [
+      "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A studio product shot of a white and navy Nike Air Monarch sneaker viewed from the lateral side against a plain white background.",
+    "key_details": [
+      "White leather upper with navy blue accents",
+      "Navy Nike swoosh on the side",
+      "Thick white midsole with navy outsole",
+      "The word 'AIR' printed on the heel midsole",
+      "Cast shadow underneath the sole"
+    ],
+    "timestamps_or_frames": [
+      "Static image"
+    ],
+    "visible_text_or_offers": [
+      "AIR",
+      "Nike Air Monarch IV",
+      "Shop Now"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "37457e70ede8834eb58760f7": {
+    "ad_id": "ad_119",
+    "media_hash": "37457e70ede8834eb58760f7",
+    "media_files": [
+      "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "A close-up shot of a hand placing a decorative, jeweled open-ear clip-on earbud onto a person's ear, with the Anker brand logo visible in the upper left corner.",
+    "key_details": [
+      "Anker brand logo in the upper left corner",
+      "Hand holding and positioning a jeweled earbud onto an ear",
+      "Close-up perspective focusing on the earbud and ear"
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:03"
+    ],
+    "visible_text_or_offers": [
+      "ANKER"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "6265d0724a2d3d0eed781331": {
+    "ad_id": "ad_95",
+    "media_hash": "6265d0724a2d3d0eed781331",
+    "media_files": [
+      "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+    ],
+    "media_type": "image",
+    "inspected_with_gemini": true,
+    "visual_summary": "An advertisement featuring three shopping bags from New Balance with promotional text offering up to 40% off select styles.",
+    "key_details": [
+      "The New Balance logo is centered at the top.",
+      "Three shopping bags are placed on a light beige background: a small white bag with red tissue paper on the left, a large red bag in the center, and a grey bag on the right.",
+      "Fine print terms and conditions are located at the bottom of the image."
+    ],
+    "timestamps_or_frames": [
+      "Static Image"
+    ],
+    "visible_text_or_offers": [
+      "Up to 40% off select styles",
+      "new balance",
+      "Offer is valid on newbalance.com and in participating stores from November 19, 2026 through December 28, 2026. Exclusions apply. Can't be applied to previous purchases or purchase of gift cards and cannot be redeemed for cash or used in combination with any other offer."
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "a407e2cde1eaadbe09e60f9e": {
+    "ad_id": "ad_137",
+    "media_hash": "a407e2cde1eaadbe09e60f9e",
+    "media_files": [
+      "media/cursor/demo-first-review-1533986461599660.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A man in a dark sweater sits in front of a laptop on a wooden desk, discussing the benefits of running multiple agents on a single prompt, concluding with a brand logo display.",
+    "key_details": [
+      "A man speaking directly to the camera and gesturing with his hands while sitting at a desk with a laptop.",
+      "Background shows a blackboard with diagrams and framed pictures on the wall.",
+      "Ends with a minimalist black cube logo resembling an arrow inside a hexagon shape on a white background."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:23",
+      "00:23-00:25"
+    ],
+    "visible_text_or_offers": [],
+    "language_observed": "en",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "b2bc7bdf3130587d0b62bb25": {
+    "ad_id": "ad_29",
+    "media_hash": "b2bc7bdf3130587d0b62bb25",
+    "media_files": [
+      "media/att/bring-your-phone-video-1001434886017838.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "An AT&T promotional video featuring a blue background, the AT&T globe logo, text transitioning from 'Same phones. New plan.' to an offer for AT&T unlimited starting at $25 per month for four lines, and hands holding multiple smartphones with various colored cases.",
+    "key_details": [
+      "White AT&T globe logo appears on a solid blue background.",
+      "Text transitions through 'Same phones. New plan.'",
+      "A hand holds up four different colored smartphones (orange, blue, green, white).",
+      "Multiple people hold up various smartphones in a group shot.",
+      "Pricing and offer details are displayed against a blue gradient background."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:01",
+      "00:01-00:03",
+      "00:04-00:05",
+      "00:06-00:11"
+    ],
+    "visible_text_or_offers": [
+      "Same phones. New plan.",
+      "AT&T",
+      "Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines",
+      "AT&T may temporarily slow data speeds if the network is busy. Taxes & fees extra. Terms & rest's apply"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  },
+  "97bf1cd22114a28d82f70758": {
+    "ad_id": "ad_135",
+    "media_hash": "97bf1cd22114a28d82f70758",
+    "media_files": [
+      "media/cursor/review-agent-work-faster-1594766782215046.mp4"
+    ],
+    "media_type": "video",
+    "inspected_with_gemini": true,
+    "visual_summary": "A man speaks about agents using computers and firing tasks off across multiple models.",
+    "key_details": [
+      "A man in a dark sweater talks about agents firing off tasks.",
+      "The man sits at a desk with an Apple laptop open.",
+      "A Cursor logo appears at the end of the video."
+    ],
+    "timestamps_or_frames": [
+      "00:00-00:27"
+    ],
+    "visible_text_or_offers": [
+      "CURSOR"
+    ],
+    "language_observed": "English",
+    "model_used": "gemini-3.5-flash-lite",
+    "error": null
+  }
+}

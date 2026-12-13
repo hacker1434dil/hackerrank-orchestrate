@@ -3,11 +3,13 @@ import path from 'node:path';
 import { parse } from 'csv-parse/sync';
 import express from 'express';
 import { CampaignAgent, DEFAULT_GEMINI_MODEL } from './code/src/agent.js';
+import { getGeminiApiKey, loadEnvFiles } from './code/src/creative.js';
 import { writeOutputCsv } from './code/src/csvWriter.js';
 import { DatasetStore } from './code/src/db.js';
 import { generateUsageReportMarkdown } from './code/main.js';
 import { evaluateCaseRecord, renderEvaluationMarkdown } from './code/evaluation/main.js';
 
+loadEnvFiles();
 const PORT = Number(process.env.PORT || 3000);
 const app = express();
 app.use(express.json());
@@ -80,7 +82,6 @@ app.get('/', (_req, res) => {
       <li>Sample requests loaded: ${store.sampleRequests.length}</li>
       <li>Campaign briefs mapped: ${store.briefsByCampaignId.size}</li>
       <li>Catalog ads loaded: ${store.adsById.size}</li>
-      <li>Gemini API configured: ${Boolean(process.env.GEMINI_API_KEY) ? 'Yes' : 'No (set GEMINI_API_KEY in AI Studio Secrets)'}</li>
       <li>Default model: <code>${DEFAULT_GEMINI_MODEL}</code></li>
       <li>Generated <code>output.csv</code> rows: ${outputRows}</li>
       <li>Saved case traces: ${traceCount}</li>
@@ -108,7 +109,7 @@ app.get('/api/health', (_req, res) => {
   res.json({
     ok: true,
     datasetLoaded: store.requests.length === 500 && store.briefsByCampaignId.size === 30,
-    geminiConfigured: Boolean(process.env.GEMINI_API_KEY),
+    geminiConfigured: Boolean(getGeminiApiKey()),
     model: DEFAULT_GEMINI_MODEL,
   });
 });
@@ -126,7 +127,7 @@ app.get('/api/status', (_req, res) => {
     sampleRequests: store.sampleRequests.length,
     campaignBriefs: store.briefsByCampaignId.size,
     ads: store.adsById.size,
-    geminiConfigured: Boolean(process.env.GEMINI_API_KEY),
+    geminiConfigured: Boolean(getGeminiApiKey()),
     model: DEFAULT_GEMINI_MODEL,
     job: jobState,
     artifacts: {
@@ -153,9 +154,9 @@ app.post('/api/run', (req, res) => {
   const resume = req.query.resume === 'true';
   const limit = req.query.limit ? Number(req.query.limit) : null;
 
-  if (!dryRun && !process.env.GEMINI_API_KEY) {
+  if (!dryRun && !getGeminiApiKey()) {
     res.status(400).json({
-      error: 'GEMINI_API_KEY is not configured. Configure it in server environment / AI Studio Secrets, or pass ?dryRun=true.',
+      error: 'Live Gemini execution is unavailable because GEMINI_API_KEY is not configured in the server environment. Pass ?dryRun=true for deterministic verification.',
     });
     return;
   }

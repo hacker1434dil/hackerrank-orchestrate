@@ -20,7 +20,7 @@ import type {
 } from './types.js';
 import { DecisionValidator } from './validator.js';
 
-export const DEFAULT_GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-4-hydrogen';
+export const DEFAULT_GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
 const CASE_OUTPUT_SCHEMA: Schema = {
   type: Type.OBJECT,
@@ -200,8 +200,9 @@ CRITICAL RULES:
    - Propose a follow-up test (status: "proposed", comparison_id: null) when the question asks what to test next or when additional evidence could change the decision. When test prices/fees/deadlines are provided in the question or ad_limits, compute estimated_cost_usd, available_for_test_usd (from remaining budget after rollout), fits_budget, and fits_deadline (including delivery + reporting window settlement).
 5. CREATIVE RECOMMENDATIONS & MULTIMODAL GROUNDING:
    - Cite ONLY creative details directly observed in the supplied ad_copy, cta, video_segment_metrics, or Gemini multimodal creative_inspections (exact MM:SS–MM:SS timestamps, frame details, visible text/offers, visual elements). Never invent visual details.
-   - When the request asks for a new creative, set ad_variant_id: null and provide concrete scene/visual, copy/headline, and CTA instructions grounded in campaign/peer evidence.
-6. CITATIONS & RATIONALE:
+   - When recommending an edit to an existing ad (e.g., changing an ad's video opening or copy), set ad_variant_id to that existing ad's ID (e.g., "ad_13"). Set ad_variant_id: null ONLY when proposing a brand-new creative concept with no base variant.
+6. METRICS, CITATIONS & RATIONALE:
+   - In decision_metrics_json, set primary.name to request.objective ("cost_per_outcome", "max_confirmed_outcomes", or "net_value"), and set secondary.unit to "percent".
    - Every source_id in evidence_refs_json must be a real ID from the retrieved records (case_XX, campaign_XX, scope_XX, ad_XX, delivery_XX, outcome-report_XX, secondary-report_XX, ad-limit_XX, ab-test_XX, video-segment_XX).
    - Write concise single-line rationale explaining how the plan achieves the client's objective within budget and limits.`;
 
@@ -475,10 +476,15 @@ export class CampaignAgent {
 
     if (inspectCreatives) {
       const adIdsToInspect = this.selectAdsForCreativeInspection(evidence);
-      for (const adId of adIdsToInspect) {
-        const ad = this.store.adsById.get(adId);
-        if (!ad) continue;
-        const { result, cached, usage } = await this.inspector.inspectCreative(ad, req.case_id, model);
+      const adsToInspect = adIdsToInspect
+        .map((adId) => this.store.adsById.get(adId))
+        .filter((ad): ad is NonNullable<typeof ad> => Boolean(ad));
+
+      const inspected = await Promise.all(
+        adsToInspect.map((ad) => this.inspector.inspectCreative(ad, req.case_id, model).then((out) => ({ ad, ...out })))
+      );
+
+      for (const { ad, result, cached, usage } of inspected) {
         creativeInspections.push(result);
         inspectionTrace.push({
           ad_id: ad.ad_id,

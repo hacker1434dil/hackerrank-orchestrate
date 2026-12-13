@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { CampaignAgent, DEFAULT_GEMINI_MODEL } from './src/agent.js';
+import { getGeminiApiKey, loadEnvFiles } from './src/creative.js';
 import { writeOutputCsv } from './src/csvWriter.js';
 import { DatasetStore } from './src/db.js';
 import type { MarketingRequest, TokenUsageEntry } from './src/types.js';
@@ -195,9 +196,10 @@ async function main(): Promise<void> {
     return;
   }
 
-  if (!process.env.GEMINI_API_KEY) {
+  loadEnvFiles();
+  if (!getGeminiApiKey()) {
     console.error(
-      'ERROR: GEMINI_API_KEY is not set. Configure GEMINI_API_KEY in AI Studio Secrets or environment variables before running the live agent.'
+      'GEMINI_API_KEY is not configured in environment variables or .env. Please add GEMINI_API_KEY in AI Studio Settings > Secrets before running the live batch agent (or pass --dry-run to verify data retrieval).'
     );
     process.exitCode = 1;
     return;

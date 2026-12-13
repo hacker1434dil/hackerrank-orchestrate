@@ -1,0 +1,347 @@
+{
+  "case_id": "case_41",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "model": "gemini-3.5-flash-lite",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Loaded cadbury.md (Cadbury · Secret Santa Postal Service)"
+    },
+    {
+      "tool": "get_case_scopes",
+      "args": {
+        "case_id": "case_41"
+      },
+      "result_summary": "Retrieved 2 scopes (1 eligible)"
+    },
+    {
+      "tool": "get_ad_performance",
+      "args": {
+        "case_id": "case_41",
+        "as_of": "2026-12-12"
+      },
+      "result_summary": "Analyzed 3 (ad, scope) placements"
+    },
+    {
+      "tool": "get_campaign_ads",
+      "args": {
+        "campaign_id": "campaign_04"
+      },
+      "result_summary": "Found 8 campaign & peer ads for campaign_04"
+    },
+    {
+      "tool": "get_peer_performance",
+      "args": {
+        "campaign_id": "campaign_04",
+        "as_of": "2026-12-12",
+        "explicitDeliveryIds": []
+      },
+      "result_summary": "Retrieved 4 peer/referenced deliveries"
+    },
+    {
+      "tool": "get_completed_ab_tests",
+      "args": {
+        "case_id": "case_41",
+        "as_of": "2026-12-12"
+      },
+      "result_summary": "Analyzed 1 A/B comparisons (ab-test_41)"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_147",
+        "media_files": [
+          "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        ]
+      },
+      "result_summary": "video: A purple themed Cadbury Secret Santa Postal Service booth features a postal worker holding a sign that says Send a free "
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_148",
+        "media_files": [
+          "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        ]
+      },
+      "result_summary": "video: A 6-second video ad featuring a man inside a purple Cadbury Secret Santa Postal Service booth, rolling up a blind to rev"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_18",
+        "media_files": [
+          "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        ]
+      },
+      "result_summary": "[CACHE] video: A 6-second video showing a man working at a Cadbury Secret Santa Postal Service kiosk, holding up a sign that says Send "
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_19",
+        "media_files": [
+          "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        ]
+      },
+      "result_summary": "[CACHE] video: A postal worker opens a purple window revealing a Cadbury Secret Santa Postal Service booth and invites viewers to send "
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_20",
+        "media_files": [
+          "media/lindt/christmas-gifts-delivered-1155160400293009.jpg"
+        ]
+      },
+      "result_summary": "[CACHE] image: A single static vertical image showing a decorated Christmas tree with wrapped gift boxes at its base inside a red room "
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_21",
+        "media_files": [
+          "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+        ]
+      },
+      "result_summary": "[CACHE] video: A 6-second video advertisement for the Cadbury Secret Santa Postal Service featuring a man behind a purple postal servic"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_22",
+        "media_files": [
+          "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4"
+        ]
+      },
+      "result_summary": "[CACHE] video: A 15-second commercial for Cadbury Secret Santa Postal Service featuring a man inside a purple postal service booth prom"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_23",
+        "media_files": [
+          "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+        ]
+      },
+      "result_summary": "[CACHE] video: A vertical purple marketing video featuring white snow-like dots and a gold dashed border. Text at the top reads 'Send a"
+    }
+  ],
+  "creative_inspections": [
+    {
+      "ad_id": "ad_147",
+      "media_type": "video",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_148",
+      "media_type": "video",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_18",
+      "media_type": "video",
+      "inspected_with_gemini": true,
+      "cached": true
+    },
+    {
+      "ad_id": "ad_19",
+      "media_type": "video",
+      "inspected_with_gemini": true,
+      "cached": true
+    },
+    {
+      "ad_id": "ad_20",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": true
+    },
+    {
+      "ad_id": "ad_21",
+      "media_type": "video",
+      "inspected_with_gemini": true,
+      "cached": true
+    },
+    {
+      "ad_id": "ad_22",
+      "media_type": "video",
+      "inspected_with_gemini": true,
+      "cached": true
+    },
+    {
+      "ad_id": "ad_23",
+      "media_type": "video",
+      "inspected_with_gemini": true,
+      "cached": true
+    }
+  ],
+  "token_usage": [
+    {
+      "case_id": "case_41",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 760,
+      "output_tokens": 266,
+      "total_tokens": 1026,
+      "timestamp": "2026-12-13T11:37:57.339Z"
+    },
+    {
+      "case_id": "case_41",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 760,
+      "output_tokens": 332,
+      "total_tokens": 1092,
+      "timestamp": "2026-12-13T11:37:54.214Z"
+    },
+    {
+      "case_id": "case_41",
+      "purpose": "agent_planning",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 10432,
+      "output_tokens": 1269,
+      "total_tokens": 14117,
+      "timestamp": "2026-12-13T11:38:05.433Z"
+    }
+  ],
+  "validation_passed": true,
+  "validation_errors": [],
+  "output": {
+    "case_id": "case_41",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_147",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.86,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "denominator": 714,
+          "numerator": 49
+        },
+        "qualifying_outcomes": 175,
+        "spend_usd": 665.35
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_140"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "denominator": 770,
+          "numerator": 56
+        },
+        "qualifying_outcomes": 77,
+        "spend_usd": 665.35
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_147",
+        "element": "ad_copy",
+        "proposed_change": "Retain and apply the opening line 'Find a participating Secret Santa poster to start your gift claim.' across eligible placements.",
+        "reason": "Proven by A/B testing to significantly improve confirmed free-gift claims and lower cost per outcome from $8.64 to $3.80.",
+        "reference": "ab-test_41",
+        "source_id": "ab-test_41"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_41",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy opening line"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform and placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA label",
+          "total arm spend"
+        ],
+        "available_for_test_usd": null,
+        "decision_rule": null,
+        "estimated_cost_usd": null,
+        "finding": "Adding the opening line 'Find a participating Secret Santa poster to start your gift claim.' to the caption successfully improved confirmed free-gift claims, reducing cost per outcome from $8.64 (control ad_21) to $3.80 (treatment ad_147) while maintaining the secondary rejection rate well below the 8% limit.",
+        "fits_budget": null,
+        "fits_deadline": null
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_41",
+        "detail": "Campaign case brief and objective parameters."
+      },
+      {
+        "source_id": "scope_140",
+        "detail": "Eligible campaign scope in Greater London with $135 max spend."
+      },
+      {
+        "source_id": "ad_147",
+        "detail": "Treatment ad variant incorporating the winning copy edit."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Control ad variant."
+      },
+      {
+        "source_id": "ab-test_41",
+        "detail": "Completed A/B test validating the effectiveness of the single creative edit."
+      },
+      {
+        "source_id": "secondary-report_634",
+        "detail": "Confirmed secondary metric report showing 6.86% rejection rate for treatment ad_147."
+      }
+    ],
+    "rationale": "Allocating the full $135 budget to ad_147 in Greater London maximizes confirmed free-gift claims based on proven A/B test results showing a superior cost per outcome of $3.80 while maintaining the secondary rejection rate at 6.86% (below the 8% limit)."
+  },
+  "duration_ms": 18691
+}

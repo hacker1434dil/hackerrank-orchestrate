@@ -1,0 +1,153 @@
+{
+  "case_id": "case_46",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-11",
+  "model": "gemini-3.5-flash-lite",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "result_summary": "Loaded fanout.md (Fanout · Publish the first cross-post)"
+    },
+    {
+      "tool": "get_case_scopes",
+      "args": {
+        "case_id": "case_46"
+      },
+      "result_summary": "Retrieved 3 scopes (1 eligible)"
+    },
+    {
+      "tool": "get_ad_performance",
+      "args": {
+        "case_id": "case_46",
+        "as_of": "2026-04-11"
+      },
+      "result_summary": "Analyzed 4 (ad, scope) placements"
+    },
+    {
+      "tool": "get_campaign_ads",
+      "args": {
+        "campaign_id": "campaign_13"
+      },
+      "result_summary": "Found 7 campaign & peer ads for campaign_13"
+    },
+    {
+      "tool": "get_peer_performance",
+      "args": {
+        "campaign_id": "campaign_13",
+        "as_of": "2026-04-11",
+        "explicitDeliveryIds": [
+          "delivery_1963"
+        ]
+      },
+      "result_summary": "Retrieved 1 peer/referenced deliveries"
+    }
+  ],
+  "creative_inspections": [],
+  "token_usage": [
+    {
+      "case_id": "case_46",
+      "purpose": "agent_planning",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 5147,
+      "output_tokens": 904,
+      "total_tokens": 7572,
+      "timestamp": "2026-12-13T11:37:59.603Z"
+    }
+  ],
+  "validation_passed": true,
+  "validation_errors": [],
+  "output": {
+    "case_id": "case_46",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1082"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1082"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.42,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "denominator": 240,
+          "numerator": 25
+        },
+        "qualifying_outcomes": 75,
+        "spend_usd": 310.15
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1082"
+        },
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "denominator": 255,
+          "numerator": 25
+        },
+        "qualifying_outcomes": 55,
+        "spend_usd": 310.15
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1082",
+        "detail": "Scope 1082 in US Eastern is eligible for campaign spend up to USD 135."
+      },
+      {
+        "source_id": "delivery_1960",
+        "detail": "Delivery 1960 for ad_58 on scope_1082 yielded 75 qualifying outcomes at 4.14 USD cost per outcome."
+      },
+      {
+        "source_id": "secondary-report_2029",
+        "detail": "Secondary failure rate for delivery 1960 is 10.42%, meeting the <= 12% limit."
+      },
+      {
+        "source_id": "delivery_1961",
+        "detail": "Delivery 1961 for ad_61 on scope_1082 yielded 55 qualifying outcomes at 5.64 USD cost per outcome."
+      },
+      {
+        "source_id": "delivery_1963",
+        "detail": "Delivery 1963 on ineligible scope_1081 is used as a reference extract but receives no budget."
+      }
+    ],
+    "rationale": "Allocating the full USD 135 budget to ad_58 on eligible scope_1082 maximizes confirmed qualifying outcomes while satisfying the two-channel publication failure rate limit of 12%."
+  },
+  "duration_ms": 6092
+}

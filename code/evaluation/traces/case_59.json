@@ -1,0 +1,210 @@
+{
+  "case_id": "case_59",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "model": "gemini-3.5-flash-lite",
+  "tool_calls": [
+    {
+      "tool": "get_campaign_brief",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Loaded chagee.md (CHAGEE · Sell the new tiramisu teas)"
+    },
+    {
+      "tool": "get_case_scopes",
+      "args": {
+        "case_id": "case_59"
+      },
+      "result_summary": "Retrieved 2 scopes (1 eligible)"
+    },
+    {
+      "tool": "get_ad_performance",
+      "args": {
+        "case_id": "case_59",
+        "as_of": "2026-07-24"
+      },
+      "result_summary": "Analyzed 3 (ad, scope) placements"
+    },
+    {
+      "tool": "get_campaign_ads",
+      "args": {
+        "campaign_id": "campaign_22"
+      },
+      "result_summary": "Found 8 campaign & peer ads for campaign_22"
+    },
+    {
+      "tool": "get_peer_performance",
+      "args": {
+        "campaign_id": "campaign_22",
+        "as_of": "2026-07-24",
+        "explicitDeliveryIds": []
+      },
+      "result_summary": "Retrieved 2 peer/referenced deliveries"
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_101",
+        "media_files": [
+          "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+        ]
+      },
+      "result_summary": "image: A promotional poster for CHAGEE featuring two variations of tea'ramisu Matcha Latte inside a polaroid-style frame, with "
+    },
+    {
+      "tool": "inspect_creative",
+      "args": {
+        "ad_id": "ad_102",
+        "media_files": [
+          "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg"
+        ]
+      },
+      "result_summary": "image: An advertisement featuring a CHAGEE cup of tiramisu Da Hong Pao milk tea with a cocoa dusting cap, displayed in a Polaro"
+    }
+  ],
+  "creative_inspections": [
+    {
+      "ad_id": "ad_101",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    },
+    {
+      "ad_id": "ad_102",
+      "media_type": "image",
+      "inspected_with_gemini": true,
+      "cached": false
+    }
+  ],
+  "token_usage": [
+    {
+      "case_id": "case_59",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1271,
+      "output_tokens": 244,
+      "total_tokens": 1515,
+      "timestamp": "2026-12-13T11:40:03.608Z"
+    },
+    {
+      "case_id": "case_59",
+      "purpose": "creative_inspection",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 1271,
+      "output_tokens": 298,
+      "total_tokens": 1569,
+      "timestamp": "2026-12-13T11:40:03.471Z"
+    },
+    {
+      "case_id": "case_59",
+      "purpose": "agent_planning",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 7109,
+      "output_tokens": 1034,
+      "total_tokens": 11089,
+      "timestamp": "2026-12-13T11:41:11.219Z"
+    }
+  ],
+  "validation_passed": true,
+  "validation_errors": [],
+  "output": {
+    "case_id": "case_59",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 46.65,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "denominator": 970,
+          "numerator": 60
+        },
+        "qualifying_outcomes": 21,
+        "spend_usd": 135
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "primary": {
+          "name": "net_value",
+          "value": 26,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "denominator": 799,
+          "numerator": 47
+        },
+        "qualifying_outcomes": 28,
+        "spend_usd": 0
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_340",
+        "detail": "Los Angeles iOS Instagram feed eligible scope with max spend 135."
+      },
+      {
+        "source_id": "ad-limit_737",
+        "detail": "Signed account finance terms for ad_101 full $135 booking yielding $9.20 contribution per qualifying order before incentive."
+      },
+      {
+        "source_id": "ad-limit_739",
+        "detail": "Signed account finance terms for ad_102 full $135 booking yielding $6.30 contribution per qualifying order before incentive."
+      },
+      {
+        "source_id": "delivery_832",
+        "detail": "Historical delivery for ad_101 with 160 qualifying outcomes on 1024.20 USD spend."
+      },
+      {
+        "source_id": "delivery_831",
+        "detail": "Historical delivery for ad_102 with 220 qualifying outcomes on 1024.20 USD spend."
+      },
+      {
+        "source_id": "secondary-report_901",
+        "detail": "Settled paid pickup cancellation rate for ad_101 is 6.19% (60/970), meeting the <= 8% limit."
+      },
+      {
+        "source_id": "secondary-report_900",
+        "detail": "Settled paid pickup cancellation rate for ad_102 is 5.88% (47/799), meeting the <= 8% limit."
+      }
+    ],
+    "rationale": "Both full-budget reservation alternatives meet the paid pickup cancellation rate ceiling. Ad_101 projects 21 qualifying outcomes resulting in a net value of $46.65, whereas ad_102 projects 28 outcomes resulting in $26.00 net value. Allocating the full $135 budget to ad_101 maximizes net value."
+  },
+  "duration_ms": 120276
+}

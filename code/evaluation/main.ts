@@ -3,7 +3,7 @@ import path from 'node:path';
 import { Type } from '@google/genai';
 import { parse } from 'csv-parse/sync';
 import { AnalyticsEngine, checkSecondaryLimit, round2 } from '../src/analytics.js';
-import { createGeminiClient, withRetry } from '../src/creative.js';
+import { createGeminiClient, getGeminiApiKey, loadEnvFiles, withRetry } from '../src/creative.js';
 import { DatasetStore } from '../src/db.js';
 import { RetrievalTools } from '../src/tools.js';
 import type {
@@ -427,12 +427,14 @@ async function main(): Promise<void> {
     return;
   }
 
+  loadEnvFiles();
   const parsedRecords = parseOutputCsv(csvPath);
   const results: CaseEvaluationResult[] = [];
-  const model = process.env.GEMINI_MODEL || 'gemini-4-hydrogen';
-  const runQual = args.qualitative && Boolean(process.env.GEMINI_API_KEY);
+  const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+  const hasApiKey = Boolean(getGeminiApiKey());
+  const runQual = args.qualitative && hasApiKey;
 
-  if (args.qualitative && !process.env.GEMINI_API_KEY) {
+  if (args.qualitative && !hasApiKey) {
     console.warn('Warning: --qualitative requested but GEMINI_API_KEY is not set; skipping qualitative LLM audit.');
   }
 

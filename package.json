@@ -1,0 +1,30 @@
+{
+  "name": "campaign-allocation-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-driven multimodal AI marketing decision agent and evaluator for HackerRank Orchestrate December 2026 (Are the Campaigns Working?).",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "start": "tsx server.ts",
+    "agent": "tsx code/main.ts",
+    "agent:sample": "tsx code/main.ts --sample",
+    "evaluate": "tsx code/evaluation/main.ts",
+    "evaluate:sample": "tsx code/evaluation/main.ts --sample",
+    "package": "tsx code/scripts/package.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "csv-parse": "^7.0.3",
+    "csv-stringify": "^6.9.0",
+    "express": "^5.3.0",
+    "jszip": "^3.10.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
+  }
+}

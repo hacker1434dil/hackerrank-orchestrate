@@ -1,0 +1,8 @@
+{
+  "name": "Are the Campaigns Working?",
+  "description": "Evidence-driven multimodal AI marketing decision agent and evaluator that allocates campaign budgets across 30 clients while enforcing eligibility, cutoff dates, and secondary metric constraints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
